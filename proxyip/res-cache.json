@@ -155,6 +155,32 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "130.49.179.159": {
+  "asn_type": "business",
+  "checked": 1794702873,
+  "company": "Baykov Ilya Sergeevich",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.61
+ },
+ "130.49.219.112": {
+  "asn_type": "hosting",
+  "checked": 1794702873,
+  "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+  "company_type": "hosting",
+  "is_abuser": true,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "132.243.204.151": {
   "asn_type": "hosting",
   "checked": 1794649300,
@@ -207,6 +233,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "138.124.118.160": {
+  "asn_type": "hosting",
+  "checked": 1794702873,
+  "company": "AEZA GROUP LLC",
+  "company_type": "hosting",
+  "is_abuser": true,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.61
+ },
  "138.124.17.217": {
   "asn_type": "hosting",
   "checked": 1794649300,
@@ -219,6 +258,19 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 99.61
+ },
+ "138.124.230.140": {
+  "asn_type": "hosting",
+  "checked": 1794702873,
+  "company": "nuxt.cloud hosting provider",
+  "company_type": "hosting",
+  "is_abuser": true,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
  },
  "138.124.30.16": {
   "asn_type": "business",
@@ -245,6 +297,19 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 100.0
+ },
+ "138.124.80.13": {
+  "asn_type": "hosting",
+  "checked": 1794702873,
+  "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+  "company_type": "hosting",
+  "is_abuser": true,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.61
  },
  "138.124.86.149": {
   "asn_type": "business",
@@ -285,6 +350,19 @@
   "is_vpn": false,
   "purity": 99.61
  },
+ "138.249.8.78": {
+  "asn_type": "hosting",
+  "checked": 1794702873,
+  "company": "GLB Bulut Teknolojisi Limited Sirketi",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "140.174.50.208": {
   "asn_type": "hosting",
   "checked": 1794183723,
@@ -314,6 +392,19 @@
  "141.0.184.108": {
   "asn_type": "isp",
   "checked": 1794649300,
+  "company": "Russian Federation",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": false,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
+ "141.0.184.160": {
+  "asn_type": "isp",
+  "checked": 1794702873,
   "company": "Russian Federation",
   "company_type": "business",
   "is_abuser": false,
@@ -493,6 +584,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "152.53.60.131": {
+  "asn_type": "hosting",
+  "checked": 1794702873,
+  "company": "netcup GmbH",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "154.12.33.148": {
   "asn_type": "business",
   "checked": 1794649300,
@@ -584,6 +688,19 @@
   "is_vpn": false,
   "purity": 98.29
  },
+ "154.7.183.116": {
+  "asn_type": "business",
+  "checked": 1794702873,
+  "company": "Cogent Communications, LLC",
+  "company_type": "isp",
+  "is_abuser": false,
+  "is_datacenter": false,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "154.83.186.95": {
   "asn_type": "business",
   "checked": 1794649300,
@@ -636,6 +753,32 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "163.5.153.228": {
+  "asn_type": "isp",
+  "checked": 1794702873,
+  "company": "jogcorp",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": false,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
+ "165.245.217.16": {
+  "asn_type": "hosting",
+  "checked": 1794702873,
+  "company": "DigitalOcean, LLC",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 98.19
+ },
  "167.17.69.166": {
   "asn_type": "hosting",
   "checked": 1794649300,
@@ -648,6 +791,19 @@
   "is_tor": false,
   "is_vpn": true,
   "purity": 98.58
+ },
+ "168.143.108.38": {
+  "asn_type": "isp",
+  "checked": 1794702873,
+  "company": "NTT America, Inc.",
+  "company_type": "isp",
+  "is_abuser": false,
+  "is_datacenter": false,
+  "is_mobile": false,
+  "is_proxy": true,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
  },
  "168.222.247.249": {
   "asn_type": "hosting",
@@ -818,6 +974,19 @@
   "is_vpn": false,
   "purity": 99.61
  },
+ "178.17.49.151": {
+  "asn_type": "hosting",
+  "checked": 1794702873,
+  "company": "WAIcore Ltd",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "178.17.53.10": {
   "asn_type": "hosting",
   "checked": 1794649300,
@@ -899,6 +1068,19 @@
  "185.10.18.238": {
   "asn_type": "hosting",
   "checked": 1794649300,
+  "company": "VIRTUA SYSTEMS SAS",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
+ "185.10.18.88": {
+  "asn_type": "hosting",
+  "checked": 1794702873,
   "company": "VIRTUA SYSTEMS SAS",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1000,6 +1182,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "185.17.122.89": {
+  "asn_type": "hosting",
+  "checked": 1794702873,
+  "company": "GTELCOM LLC",
+  "company_type": "isp",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "185.209.82.152": {
   "asn_type": "hosting",
   "checked": 1794649300,
@@ -1065,6 +1260,19 @@
   "is_vpn": false,
   "purity": 99.61
  },
+ "185.234.100.41": {
+  "asn_type": "hosting",
+  "checked": 1794702873,
+  "company": "Jogcorp SAS",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.61
+ },
  "185.236.20.238": {
   "asn_type": "hosting",
   "checked": 1794220856,
@@ -1094,6 +1302,19 @@
  "185.236.26.136": {
   "asn_type": "isp",
   "checked": 1794649300,
+  "company": "Huize Holdings LLC",
+  "company_type": "hosting",
+  "is_abuser": true,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
+ "185.236.26.208": {
+  "asn_type": "isp",
+  "checked": 1794702873,
   "company": "Huize Holdings LLC",
   "company_type": "hosting",
   "is_abuser": true,
@@ -1611,6 +1832,19 @@
   "is_vpn": false,
   "purity": 99.61
  },
+ "195.133.38.112": {
+  "asn_type": "hosting",
+  "checked": 1794702873,
+  "company": "NKtelecom INC",
+  "company_type": "hosting",
+  "is_abuser": true,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "195.133.65.202": {
   "asn_type": "hosting",
   "checked": 1794649300,
@@ -2013,19 +2247,6 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 98.44
- },
- "216.167.125.99": {
-  "asn_type": "business",
-  "checked": 1794096440,
-  "company": "NTT America, Inc.",
-  "company_type": "isp",
-  "is_abuser": false,
-  "is_datacenter": false,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.43
  },
  "216.238.53.98": {
   "asn_type": "hosting",
@@ -3963,19 +4184,6 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 100.0
- },
- "94.228.168.228": {
-  "asn_type": "hosting",
-  "checked": 1794096440,
-  "company": "NetCrafters OU",
-  "company_type": "hosting",
-  "is_abuser": true,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 98.83
  },
  "94.228.171.26": {
   "asn_type": "hosting",
