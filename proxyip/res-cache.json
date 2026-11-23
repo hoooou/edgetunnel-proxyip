@@ -285,6 +285,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "138.124.80.13": {
+  "asn_type": "hosting",
+  "checked": 1795433621,
+  "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+  "company_type": "hosting",
+  "is_abuser": true,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.61
+ },
  "138.124.86.149": {
   "asn_type": "business",
   "checked": 1795425366,
@@ -1208,6 +1221,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "185.239.142.189": {
+  "asn_type": "business",
+  "checked": 1795433621,
+  "company": "Individual Entrepreneur Anton Levin",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "185.242.113.75": {
   "asn_type": "hosting",
   "checked": 1795425366,
@@ -1285,6 +1311,19 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 99.22
+ },
+ "188.92.28.24": {
+  "asn_type": "business",
+  "checked": 1795433621,
+  "company": "Baykov Ilya Sergeevich",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
  },
  "192.145.29.34": {
   "asn_type": "business",
@@ -1728,6 +1767,19 @@
   "is_vpn": false,
   "purity": 98.44
  },
+ "195.96.156.121": {
+  "asn_type": "business",
+  "checked": 1795433621,
+  "company": "Individual Entrepreneur Anton Levin",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "195.96.156.240": {
   "asn_type": "business",
   "checked": 1795425366,
@@ -1884,6 +1936,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "213.176.17.62": {
+  "asn_type": "hosting",
+  "checked": 1795433621,
+  "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+  "company_type": "hosting",
+  "is_abuser": true,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "213.176.18.108": {
   "asn_type": "hosting",
   "checked": 1795425366,
@@ -1940,6 +2005,19 @@
   "asn_type": "business",
   "checked": 1794914630,
   "company": "VDSKA NL1",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
+ "217.179.49.153": {
+  "asn_type": "business",
+  "checked": 1795433621,
+  "company": "VDSKA FL1",
   "company_type": "business",
   "is_abuser": false,
   "is_datacenter": true,
@@ -2052,6 +2130,19 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 99.61
+ },
+ "45.131.185.203": {
+  "asn_type": "hosting",
+  "checked": 1795433621,
+  "company": "Baxet Group Inc.",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
  },
  "45.133.16.41": {
   "asn_type": "hosting",
@@ -2248,6 +2339,19 @@
   "is_vpn": false,
   "purity": 99.61
  },
+ "46.20.106.214": {
+  "asn_type": "business",
+  "checked": 1795433621,
+  "company": "Baykov Ilya Sergeevich",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "46.249.100.111": {
   "asn_type": "hosting",
   "checked": 1795425366,
@@ -2368,6 +2472,19 @@
  "5.175.236.58": {
   "asn_type": "isp",
   "checked": 1795425366,
+  "company": "NyaNet",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.61
+ },
+ "5.175.236.6": {
+  "asn_type": "isp",
+  "checked": 1795433621,
   "company": "NyaNet",
   "company_type": "business",
   "is_abuser": false,
@@ -2864,6 +2981,19 @@
   "checked": 1795425857,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
+ "84.19.3.83": {
+  "asn_type": "business",
+  "checked": 1795433621,
+  "company": "Individual Entrepreneur Anton Levin",
+  "company_type": "business",
   "is_abuser": false,
   "is_datacenter": true,
   "is_mobile": false,
