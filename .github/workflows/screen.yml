@@ -66,9 +66,9 @@ jobs:
             # default IPv4 prefilter stays on. Checked directly from the sandbox: all 27 returned
             # 200 for x.com, chatgpt.com and claude.ai. The colos are where the proxy reaches CF,
             # not where it exits: every one of them traces as loc=TR, so all six are accepted.
-            # Bandwidth through the Worker is not measured yet; the floors start at the lowest
-            # value used for HK and should be adjusted after the first round.
-            env: "COUNTRY=TR COLOS=IST,SOF,AMS,VIE,FRA,MXP TOP_N=8 MIN_KEEP=2 STAGE2=60 SITE_POOL=30 MIN_DOWN=8 MIN_UP=2.5"
+            # First round (8/2.5) kept 2 of 26 that passed the site checks: the others sat at 6-9 Mbps
+            # down / 2.0-2.8 up, a shared ceiling of the path like HK, so the floors are 6/2.
+            env: "COUNTRY=TR COLOS=IST,SOF,AMS,VIE,FRA,MXP TOP_N=12 MIN_KEEP=2 STAGE2=60 SITE_POOL=30 MIN_DOWN=6 MIN_UP=2"
           - name: res
             script: residential.py
             out: res.txt
