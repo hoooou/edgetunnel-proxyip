@@ -9,7 +9,7 @@ EdgeTunnel 不能直接读 raw 链接当 ProxyIP（`https://` 开头会被当成
 
 ## 运行结构
 
-一个 workflow，matrix 起多个 runner。当前 Worker 放在东京，所以只跑 `apac`（东京、新加坡）、`hk`（香港）和 `res`（住宅）三份；`us`（美西）已停用——从东京测美西每条都是跨太平洋，17–19 Mbps 下行，测不出好坏，停用后 `us.proxyip` 那条 TXT 保持上一份好数据不变。哪天把 Placement 换回美西，把 workflow 里那段注释打开、门槛恢复即可。三个列表同时跑、各自独立测速，互不抢带宽；跑完由单独的 `publish` job 汇总三份结果，一次提交，并按各自变量更新三条 TXT 记录。某个列表这一轮失败时不会覆盖旧列表、也不会动它的 DNS 记录（靠 `<列表>.ok` 标记判断）。
+一个 workflow，matrix 起多个 runner。当前 Worker 放在东京，所以只跑 `apac`（东京、新加坡）、`hk`（香港）、`tr`（土耳其）和 `res`（住宅）四份；`us`（美西）已停用——从东京测美西每条都是跨太平洋，17–19 Mbps 下行，测不出好坏，停用后 `us.proxyip` 那条 TXT 保持上一份好数据不变。哪天把 Placement 换回美西，把 workflow 里那段注释打开、门槛恢复即可。四个列表同时跑、各自独立测速，互不抢带宽；跑完由单独的 `publish` job 汇总四份结果，一次提交，并按各自变量更新四条 TXT 记录。某个列表这一轮失败时不会覆盖旧列表、也不会动它的 DNS 记录（靠 `<列表>.ok` 标记判断）。
 
 ## 筛选方法
 
@@ -36,7 +36,7 @@ EdgeTunnel 不能直接读 raw 链接当 ProxyIP（`https://` 开头会被当成
 2. 本仓库 Settings → Secrets and variables → Actions：
    - Secrets：`SUB_URL` = 订阅链接（含 token）；`CF_API_TOKEN` = 上一步的 token
    - Variables：`CF_ZONE` = 你的域名（例如 `example.com`）；`CF_RECORD` = `us.proxyip.<你的域名>`；可选 `CF_ZONE_ID`（token 看不到 zone 列表时填）、`ENTRY_IP`
-   - 每份列表各有一条记录变量，没设的那份只提交 `proxyip/*.txt`、不发 DNS：`CF_RECORD`（us）、`CF_RECORD_APAC`（apac）、`CF_RECORD_HK`（hk）、`CF_RECORD_RES`（res-住宅）
+   - 每份列表各有一条记录变量，没设的那份只提交 `proxyip/*.txt`、不发 DNS：`CF_RECORD`（us）、`CF_RECORD_APAC`（apac）、`CF_RECORD_HK`（hk）、`CF_RECORD_TR`（tr）、`CF_RECORD_RES`（res-住宅）
 3. Actions 页手动 Run workflow 一次，确认 `proxyip/us.txt` 已生成、DNS 里出现 TXT 记录。
 4. EdgeTunnel 面板「反代」→ PROXYIP 改成 `us.proxyip.<你的域名>`，保存，客户端更新订阅。
 

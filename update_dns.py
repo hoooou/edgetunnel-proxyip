@@ -3,8 +3,8 @@
 
 Environment:
   CF_API_TOKEN  required  token with Zone:DNS:Edit on the one zone only
-  CF_ZONE       required  e.g. yieti.top
-  RECORD        required  full name, e.g. us.proxyip.yieti.top
+  CF_ZONE       required  e.g. example.com
+  RECORD        required  full name, e.g. us.proxyip.example.com
   FILE          default proxyip/us.txt
   CF_API        default https://api.cloudflare.com/client/v4 (override for tests)
 """
