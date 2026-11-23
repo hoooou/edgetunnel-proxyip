@@ -20,6 +20,7 @@ Environment:
   COLOS         default SJC,LAX,SEA,PDX      CF colos reported by the candidate list
   PER_COUNTRY   optional quota in the final list, e.g. JP:4,SG:4
   ENTRY_IP      default: first subscription node's server
+  NODE_NETWORK  set to ws to talk to the Worker over WebSocket whatever the subscription says
   TOP_N         default 6
   MIN_KEEP      default max(2, TOP_N // 2)   refuse to overwrite the list below this many
   OUT           default proxyip/us.txt
@@ -195,6 +196,15 @@ def base_node():
             node = _load_node()
         except (OSError, ValueError):
             sys.exit("subscription unavailable and no cached node")
+    # The Worker's xhttp transport stopped carrying traffic after the move to a new Worker
+    # (11-23: the tunnel opens and every request ends in a 502, even to non-Cloudflare sites, so
+    # stage 1 saw 0 alive), while WebSocket on the same host, UUID and entry works and honours
+    # /proxyip=. Screening does not care which transport reaches the Worker, so it can be forced.
+    if os.environ.get("NODE_NETWORK") == "ws" and node.get("network") != "ws":
+        host = node.get("servername") or (node.get("xhttp-opts") or {}).get("host") or node["server"]
+        node = {k: v for k, v in node.items() if k not in ("network", "xhttp-opts", "ws-opts")}
+        node["network"] = "ws"
+        node["ws-opts"] = {"path": "/", "headers": {"Host": host}}
     if node.get("network") == "xhttp":
         opts_key = "xhttp-opts"
     elif node.get("network") == "ws":

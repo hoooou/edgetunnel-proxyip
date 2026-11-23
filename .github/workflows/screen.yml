@@ -75,6 +75,7 @@ jobs:
             json: res.json
             env: "RES_BW_CONC=2"
     env:
+      NODE_NETWORK: ws   # xhttp to the new Worker does not carry traffic; WebSocket does
       MIHOMO_VERSION: v1.19.32
       MIHOMO_SHA256: ba3ce607747a07f948fc35780e108a4a7c7f552a38b9bd4d115f313ebcb89c20
     steps:
