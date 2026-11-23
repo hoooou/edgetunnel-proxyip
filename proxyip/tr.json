@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-11-23T09:16:41Z",
+  "source": "https://zip.cm.edu.kg.cmliussss.net/all.json",
+  "probe": "https://claude.ai/cdn-cgi/trace",
+  "sites": [
+    "https://x.com/",
+    "https://api.x.com/1.1/hashflags.json",
+    "https://chatgpt.com/backend-anon/me"
+  ],
+  "require_ipv4_egress": true,
+  "prefilter_ipv4_egress": true,
+  "country": "TR",
+  "per_country": {},
+  "colos": [
+    "AMS",
+    "FRA",
+    "IST",
+    "MXP",
+    "SOF",
+    "VIE"
+  ],
+  "min_keep": 2,
+  "tested": 27,
+  "alive": 27,
+  "down_url": "https://registry.npmjs.org/typescript/-/typescript-5.6.3.tgz",
+  "up_url": "https://cdnjs.cloudflare.com/",
+  "min_down_mbps": 8.0,
+  "min_up_mbps": 2.5,
+  "results": [
+    {
+      "proxyip": "82.26.198.25",
+      "colo": "VIE",
+      "delay_median_ms": 1519.0,
+      "delay_max_ms": 1571,
+      "site_ttfb_s": [
+        1.68,
+        1.63,
+        1.65
+      ],
+      "down_mbps": 8.1,
+      "up_mbps": 4.5,
+      "video_ttfb_s": 0.36,
+      "video_mbps": 15.2
+    },
+    {
+      "proxyip": "82.26.136.195:8443",
+      "colo": "VIE",
+      "delay_median_ms": 1614.0,
+      "delay_max_ms": 1634,
+      "site_ttfb_s": [
+        2.01,
+        1.68,
+        2.51
+      ],
+      "down_mbps": 8.0,
+      "up_mbps": 3.2,
+      "video_ttfb_s": 0.4,
+      "video_mbps": 15.0
+    }
+  ]
+}
