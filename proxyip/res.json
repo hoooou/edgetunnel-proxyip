@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T11:35:48Z",
+  "generated_at": "2026-11-24T02:03:30Z",
   "definition": "ipapi.is company.type=isp and is_datacenter=false; purity=100*(1-company.abuser_score)",
   "order": "candidates -> ip-api non-hosting -> reachable with own IPv4 egress -> ipapi.is residential/purity -> sites + bandwidth",
   "countries": [
@@ -28,22 +28,22 @@
   "min_purity": 90.0,
   "candidates": 1865,
   "not_hosting": 335,
-  "own_egress": 263,
+  "own_egress": 257,
   "residential": 13,
-  "usable": 10,
+  "usable": 4,
   "results": [
     {
       "proxyip": "24.141.96.92:8443",
-      "delay_ms": 1056,
-      "down_mbps": 12.1,
-      "up_mbps": 4.0,
+      "delay_ms": 1278,
+      "down_mbps": 10.6,
+      "up_mbps": 2.8,
       "site_ttfb_s": [
-        1.2,
-        1.08,
-        1.11
+        0.68,
+        1.41,
+        1.4
       ],
-      "video_ttfb_s": 0.47,
-      "video_mbps": 13.4,
+      "video_ttfb_s": 0.73,
+      "video_mbps": 8.0,
       "country": "CA",
       "colo": "YYZ",
       "company": "Cogeco Cable Canada Inc.",
@@ -51,71 +51,17 @@
       "is_mobile": false
     },
     {
-      "proxyip": "99.63.206.163",
-      "delay_ms": 1127,
-      "down_mbps": 6.8,
-      "up_mbps": 3.6,
-      "site_ttfb_s": [
-        1.25,
-        1.19,
-        1.22
-      ],
-      "video_ttfb_s": 0.42,
-      "video_mbps": 14.0,
-      "country": "US",
-      "colo": "ORD",
-      "company": "AT&T Enterprises, LLC",
-      "purity": 100.0,
-      "is_mobile": false
-    },
-    {
-      "proxyip": "2.7.113.69",
-      "delay_ms": 1411,
-      "down_mbps": 8.7,
-      "up_mbps": 2.3,
-      "site_ttfb_s": [
-        1.51,
-        1.42,
-        1.46
-      ],
-      "video_ttfb_s": 0.43,
-      "video_mbps": 14.1,
-      "country": "FR",
-      "colo": "MRS",
-      "company": "POP GRE",
-      "purity": 100.0,
-      "is_mobile": false
-    },
-    {
-      "proxyip": "193.106.150.144",
-      "delay_ms": 1438,
-      "down_mbps": 8.0,
-      "up_mbps": 2.4,
-      "site_ttfb_s": [
-        1.76,
-        1.53,
-        1.51
-      ],
-      "video_ttfb_s": 0.38,
-      "video_mbps": 14.9,
-      "country": "NL",
-      "colo": "AMS",
-      "company": "Inweb Ltd.",
-      "purity": 100.0,
-      "is_mobile": false
-    },
-    {
       "proxyip": "50.35.41.6",
-      "delay_ms": 851,
-      "down_mbps": 15.5,
-      "up_mbps": 5.7,
+      "delay_ms": 1003,
+      "down_mbps": 13.4,
+      "up_mbps": 4.2,
       "site_ttfb_s": [
-        0.86,
-        0.93,
-        0.92
+        1.03,
+        1.1,
+        1.09
       ],
-      "video_ttfb_s": 0.38,
-      "video_mbps": 15.0,
+      "video_ttfb_s": 0.59,
+      "video_mbps": 8.8,
       "country": "US",
       "colo": "SEA",
       "company": "Ziply Fiber",
@@ -123,57 +69,39 @@
       "is_mobile": false
     },
     {
-      "proxyip": "71.168.153.36",
-      "delay_ms": 1128,
-      "down_mbps": 12.3,
-      "up_mbps": 2.9,
+      "proxyip": "86.53.110.15",
+      "delay_ms": 1523,
+      "down_mbps": 7.9,
+      "up_mbps": 2.1,
       "site_ttfb_s": [
-        1.15,
-        1.1,
-        1.16
+        1.58,
+        1.54,
+        1.43
       ],
-      "video_ttfb_s": 0.36,
-      "video_mbps": 15.1,
-      "country": "US",
-      "colo": "EWR",
-      "company": "Verizon Business",
-      "purity": 99.99,
+      "video_ttfb_s": 0.59,
+      "video_mbps": 8.7,
+      "country": "DE",
+      "colo": "FRA",
+      "company": "GTT-CUSTOMER",
+      "purity": 99.9,
       "is_mobile": false
     },
     {
-      "proxyip": "82.64.120.239",
-      "delay_ms": 1337,
-      "down_mbps": 9.0,
-      "up_mbps": 2.2,
+      "proxyip": "86.53.110.160",
+      "delay_ms": 1514,
+      "down_mbps": 8.3,
+      "up_mbps": 2.1,
       "site_ttfb_s": [
-        1.45,
-        1.46,
-        1.39
+        1.68,
+        1.52,
+        1.46
       ],
-      "video_ttfb_s": 1.27,
-      "video_mbps": 7.1,
-      "country": "FR",
-      "colo": "CDG",
-      "company": "Free SAS",
-      "purity": 99.98,
-      "is_mobile": false
-    },
-    {
-      "proxyip": "174.108.80.25:8443",
-      "delay_ms": 1326,
-      "down_mbps": 7.6,
-      "up_mbps": 2.4,
-      "site_ttfb_s": [
-        1.21,
-        1.24,
-        1.28
-      ],
-      "video_ttfb_s": 0.43,
-      "video_mbps": 14.0,
-      "country": "US",
-      "colo": "ATL",
-      "company": "Charter Communications Inc",
-      "purity": 99.98,
+      "video_ttfb_s": 0.59,
+      "video_mbps": 8.7,
+      "country": "DE",
+      "colo": "FRA",
+      "company": "GTT-CUSTOMER",
+      "purity": 99.85,
       "is_mobile": false
     }
   ]
