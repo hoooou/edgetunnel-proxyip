@@ -480,6 +480,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "143.20.165.183": {
+  "asn_type": "hosting",
+  "checked": 1795693502,
+  "company": "Company 64d3458brTzt8gEz",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "147.45.135.174": {
   "asn_type": "hosting",
   "checked": 1795425366,
