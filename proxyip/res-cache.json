@@ -558,6 +558,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "154.12.33.148": {
+  "asn_type": "hosting",
+  "checked": 1795864252,
+  "company": "NetLab Global",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.96
+ },
  "154.211.2.177": {
   "asn_type": "hosting",
   "checked": 1795425366,
