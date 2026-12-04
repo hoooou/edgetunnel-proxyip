@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:47:26Z",
+  "generated_at": "2026-12-04T17:38:57Z",
   "definition": "ipapi.is company.type=isp and is_datacenter=false; purity=100*(1-company.abuser_score)",
   "order": "candidates -> ip-api non-hosting -> reachable with own IPv4 egress -> ipapi.is residential/purity -> sites + bandwidth",
   "countries": [
@@ -27,23 +27,23 @@
   ],
   "min_purity": 90.0,
   "candidates": 1678,
-  "not_hosting": 276,
-  "own_egress": 212,
-  "residential": 10,
-  "usable": 10,
+  "not_hosting": 275,
+  "own_egress": 216,
+  "residential": 11,
+  "usable": 8,
   "results": [
     {
       "proxyip": "24.141.96.92:8443",
-      "delay_ms": 1148,
-      "down_mbps": 12.6,
-      "up_mbps": 3.4,
+      "delay_ms": 1403,
+      "down_mbps": 10.8,
+      "up_mbps": 2.8,
       "site_ttfb_s": [
-        0.72,
-        1.13,
-        1.27
+        1.34,
+        1.28,
+        1.4
       ],
-      "video_ttfb_s": 0.45,
-      "video_mbps": 12.9,
+      "video_ttfb_s": 0.61,
+      "video_mbps": 8.2,
       "country": "CA",
       "colo": "YYZ",
       "company": "Cogeco Cable Canada Inc.",
@@ -51,53 +51,35 @@
       "is_mobile": false
     },
     {
-      "proxyip": "89.34.167.181",
-      "delay_ms": 1546,
-      "down_mbps": 9.2,
-      "up_mbps": 2.2,
+      "proxyip": "99.63.206.163",
+      "delay_ms": 1371,
+      "down_mbps": 6.5,
+      "up_mbps": 3.4,
       "site_ttfb_s": [
-        1.53,
-        1.58,
-        1.42
+        1.4,
+        1.36,
+        1.37
       ],
-      "video_ttfb_s": 0.44,
-      "video_mbps": 12.7,
-      "country": "GB",
-      "colo": "LHR",
-      "company": "Hyperoptic Ltd",
-      "purity": 100.0,
-      "is_mobile": false
-    },
-    {
-      "proxyip": "2.7.113.69",
-      "delay_ms": 1374,
-      "down_mbps": 8.8,
-      "up_mbps": 2.1,
-      "site_ttfb_s": [
-        2.94,
-        1.64,
-        1.52
-      ],
-      "video_ttfb_s": 0.4,
-      "video_mbps": 12.7,
-      "country": "FR",
-      "colo": "MRS",
-      "company": "POP GRE",
+      "video_ttfb_s": 0.79,
+      "video_mbps": 8.5,
+      "country": "US",
+      "colo": "ORD",
+      "company": "AT&T Enterprises, LLC",
       "purity": 100.0,
       "is_mobile": false
     },
     {
       "proxyip": "50.35.41.6",
-      "delay_ms": 818,
-      "down_mbps": 16.1,
-      "up_mbps": 3.5,
+      "delay_ms": 1101,
+      "down_mbps": 13.0,
+      "up_mbps": 3.3,
       "site_ttfb_s": [
-        0.97,
-        0.92,
-        0.9
+        1.09,
+        1.13,
+        1.12
       ],
-      "video_ttfb_s": 0.54,
-      "video_mbps": 11.8,
+      "video_ttfb_s": 0.61,
+      "video_mbps": 8.4,
       "country": "US",
       "colo": "SEA",
       "company": "Ziply Fiber",
@@ -105,17 +87,35 @@
       "is_mobile": false
     },
     {
-      "proxyip": "71.168.153.36",
-      "delay_ms": 1174,
-      "down_mbps": 12.0,
-      "up_mbps": 2.6,
+      "proxyip": "123.51.23.113",
+      "delay_ms": 1324,
+      "down_mbps": 12.4,
+      "up_mbps": 2.5,
       "site_ttfb_s": [
-        1.96,
-        1.16,
-        1.32
+        1.43,
+        1.39,
+        1.21
       ],
-      "video_ttfb_s": 0.4,
-      "video_mbps": 13.9,
+      "video_ttfb_s": 0.59,
+      "video_mbps": 8.8,
+      "country": "AU",
+      "colo": "SYD",
+      "company": "TELCOINABOX PTY LTD - network administrator",
+      "purity": 99.99,
+      "is_mobile": false
+    },
+    {
+      "proxyip": "71.168.153.36",
+      "delay_ms": 1364,
+      "down_mbps": 10.9,
+      "up_mbps": 2.4,
+      "site_ttfb_s": [
+        1.53,
+        1.3,
+        1.51
+      ],
+      "video_ttfb_s": 0.59,
+      "video_mbps": 8.7,
       "country": "US",
       "colo": "EWR",
       "company": "Verizon Business",
@@ -124,16 +124,16 @@
     },
     {
       "proxyip": "174.108.80.25:8443",
-      "delay_ms": 1207,
-      "down_mbps": 8.0,
-      "up_mbps": 2.5,
+      "delay_ms": 1378,
+      "down_mbps": 7.0,
+      "up_mbps": 2.0,
       "site_ttfb_s": [
-        1.72,
-        1.3,
-        1.31
+        1.48,
+        1.34,
+        1.5
       ],
-      "video_ttfb_s": 0.45,
-      "video_mbps": 12.6,
+      "video_ttfb_s": 0.55,
+      "video_mbps": 9.2,
       "country": "US",
       "colo": "IAD",
       "company": "Charter Communications Inc",
@@ -141,39 +141,39 @@
       "is_mobile": false
     },
     {
-      "proxyip": "123.51.23.113",
-      "delay_ms": 1049,
-      "down_mbps": 6.6,
-      "up_mbps": 2.8,
-      "site_ttfb_s": [
-        1.3,
-        1.35,
-        1.15
-      ],
-      "video_ttfb_s": 0.42,
-      "video_mbps": 13.6,
-      "country": "AU",
-      "colo": "SYD",
-      "company": "TELCOINABOX PTY LTD - network administrator",
-      "purity": 99.99,
-      "is_mobile": false
-    },
-    {
       "proxyip": "172.117.126.136",
-      "delay_ms": 1022,
-      "down_mbps": 10.6,
-      "up_mbps": 3.1,
+      "delay_ms": 1112,
+      "down_mbps": 9.7,
+      "up_mbps": 2.6,
       "site_ttfb_s": [
-        1.0,
-        0.93,
-        1.04
+        1.24,
+        1.14,
+        1.25
       ],
-      "video_ttfb_s": 0.41,
-      "video_mbps": 13.5,
+      "video_ttfb_s": 0.62,
+      "video_mbps": 8.3,
       "country": "US",
       "colo": "LAX",
       "company": "Charter Communications Inc",
       "purity": 99.98,
+      "is_mobile": false
+    },
+    {
+      "proxyip": "86.53.110.160",
+      "delay_ms": 1584,
+      "down_mbps": 7.9,
+      "up_mbps": 2.1,
+      "site_ttfb_s": [
+        1.58,
+        1.56,
+        1.39
+      ],
+      "video_ttfb_s": 0.54,
+      "video_mbps": 9.6,
+      "country": "DE",
+      "colo": "FRA",
+      "company": "GTT-CUSTOMER",
+      "purity": 99.85,
       "is_mobile": false
     }
   ]
