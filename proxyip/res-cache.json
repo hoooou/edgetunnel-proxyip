@@ -428,6 +428,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "143.20.160.195": {
+  "asn_type": "hosting",
+  "checked": 1796595189,
+  "company": "Company 64d3458brTzt8gEz",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "143.20.160.43": {
   "asn_type": "hosting",
   "checked": 1796102567,
@@ -1857,6 +1870,19 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 98.83
+ },
+ "216.167.125.99": {
+  "asn_type": "isp",
+  "checked": 1796595189,
+  "company": "NTT America, Inc.",
+  "company_type": "isp",
+  "is_abuser": false,
+  "is_datacenter": false,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.7
  },
  "216.57.106.100": {
   "asn_type": "hosting",
