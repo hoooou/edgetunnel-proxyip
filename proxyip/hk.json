@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:13:39Z",
+  "generated_at": "2026-12-07T12:25:43Z",
   "source": "https://zip.cm.edu.kg.cmliussss.net/all.json",
   "probe": "https://claude.ai/cdn-cgi/trace",
   "sites": [
@@ -15,8 +15,8 @@
     "HKG"
   ],
   "min_keep": 2,
-  "tested": 84,
-  "alive": 76,
+  "tested": 81,
+  "alive": 75,
   "down_url": "https://registry.npmjs.org/typescript/-/typescript-5.6.3.tgz",
   "up_url": "https://cdnjs.cloudflare.com/",
   "min_down_mbps": 8.0,
@@ -25,62 +25,32 @@
     {
       "proxyip": "45.38.60.153:2053",
       "colo": "HKG",
-      "delay_median_ms": 865.5,
-      "delay_max_ms": 946,
+      "delay_median_ms": 854.5,
+      "delay_max_ms": 869,
       "site_ttfb_s": [
-        1.05,
-        1.02,
-        0.9
+        1.01,
+        0.98,
+        0.83
       ],
-      "down_mbps": 15.2,
-      "up_mbps": 3.4,
-      "video_ttfb_s": 0.59,
-      "video_mbps": 8.9
+      "down_mbps": 16.2,
+      "up_mbps": 3.2,
+      "video_ttfb_s": 0.61,
+      "video_mbps": 9.5
     },
     {
       "proxyip": "47.239.4.246",
       "colo": "HKG",
-      "delay_median_ms": 876.0,
-      "delay_max_ms": 1134,
+      "delay_median_ms": 922.5,
+      "delay_max_ms": 1050,
       "site_ttfb_s": [
-        1.13,
-        1.06,
-        0.85
+        1.02,
+        1.14,
+        0.82
       ],
-      "down_mbps": 20.2,
-      "up_mbps": 3.4,
-      "video_ttfb_s": 0.61,
-      "video_mbps": 8.6
-    },
-    {
-      "proxyip": "45.192.247.177",
-      "colo": "HKG",
-      "delay_median_ms": 872.5,
-      "delay_max_ms": 917,
-      "site_ttfb_s": [
-        1.03,
-        0.98,
-        0.84
-      ],
-      "down_mbps": 14.9,
-      "up_mbps": 3.4,
-      "video_ttfb_s": 0.63,
-      "video_mbps": 8.3
-    },
-    {
-      "proxyip": "219.76.13.177",
-      "colo": "HKG",
-      "delay_median_ms": 890.0,
-      "delay_max_ms": 916,
-      "site_ttfb_s": [
-        1.05,
-        1.03,
-        0.88
-      ],
-      "down_mbps": 15.7,
-      "up_mbps": 3.4,
-      "video_ttfb_s": 0.65,
-      "video_mbps": 8.1
+      "down_mbps": 15.3,
+      "up_mbps": 3.5,
+      "video_ttfb_s": 0.6,
+      "video_mbps": 8.8
     }
   ]
 }
