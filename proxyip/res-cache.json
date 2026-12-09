@@ -729,7 +729,7 @@
  },
  "178.83.203.218": {
   "asn_type": "hosting",
-  "checked": 1796192560,
+  "checked": 1796831169,
   "company": "Company 670ebe0bT3WPiqu2",
   "company_type": "business",
   "is_abuser": false,
@@ -738,7 +738,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 100.0
+  "purity": 99.61
  },
  "185.10.18.238": {
   "asn_type": "hosting",
@@ -844,9 +844,22 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "185.221.223.198": {
+  "asn_type": "hosting",
+  "checked": 1796831169,
+  "company": "HZ NA68",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "185.234.100.241": {
   "asn_type": "hosting",
-  "checked": 1796192560,
+  "checked": 1796831169,
   "company": "Jogcorp SAS",
   "company_type": "hosting",
   "is_abuser": false,
@@ -927,19 +940,6 @@
   "checked": 1796702170,
   "company": "Raiola Networks S.L.",
   "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
- "185.250.181.147": {
-  "asn_type": "government",
-  "checked": 1796192560,
-  "company": "Individual Entrepreneur Anton Levin",
-  "company_type": "business",
   "is_abuser": false,
   "is_datacenter": true,
   "is_mobile": false,
@@ -1081,6 +1081,19 @@
  "193.38.235.100": {
   "asn_type": "hosting",
   "checked": 1796702170,
+  "company": "ALEKSEI FEDOROV PR KRUSEVAC",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.61
+ },
+ "193.38.235.236": {
+  "asn_type": "hosting",
+  "checked": 1796831169,
   "company": "ALEKSEI FEDOROV PR KRUSEVAC",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1249,7 +1262,7 @@
  },
  "195.133.44.21": {
   "asn_type": "hosting",
-  "checked": 1796192560,
+  "checked": 1796831169,
   "company": "GLB Bulut Teknolojisi Limited Sirketi",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1392,9 +1405,9 @@
  },
  "2.7.113.69": {
   "asn_type": "isp",
-  "checked": 1796192560,
+  "checked": 1796831169,
   "company": "POP GRE",
-  "company_type": "isp",
+  "company_type": "business",
   "is_abuser": false,
   "is_datacenter": false,
   "is_mobile": false,
@@ -1535,7 +1548,7 @@
  },
  "216.57.106.100": {
   "asn_type": "hosting",
-  "checked": 1796192560,
+  "checked": 1796831169,
   "company": "Timeweb, LLP",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1561,7 +1574,7 @@
  },
  "217.179.48.74": {
   "asn_type": "government",
-  "checked": 1796192560,
+  "checked": 1796831169,
   "company": "VDSKA NL1",
   "company_type": "business",
   "is_abuser": false,
@@ -1766,19 +1779,6 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 100.0
- },
- "45.144.232.27": {
-  "asn_type": "isp",
-  "checked": 1796192560,
-  "company": "Baykov Ilya Sergeevich",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.61
  },
  "45.151.233.211": {
   "asn_type": "isp",
@@ -2081,7 +2081,7 @@
  },
  "66.163.118.13": {
   "asn_type": "hosting",
-  "checked": 1796192560,
+  "checked": 1796831169,
   "company": "GTHost",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2162,19 +2162,6 @@
   "checked": 1796702170,
   "company": "Individual Entrepreneur Anton Levin",
   "company_type": "business",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
- "80.89.238.254": {
-  "asn_type": "hosting",
-  "checked": 1796192560,
-  "company": "Podaon SIA",
-  "company_type": "hosting",
   "is_abuser": false,
   "is_datacenter": true,
   "is_mobile": false,
@@ -2391,19 +2378,6 @@
   "is_vpn": false,
   "purity": 98.83
  },
- "86.53.110.15": {
-  "asn_type": "isp",
-  "checked": 1796192560,
-  "company": "GTT-CUSTOMER",
-  "company_type": "isp",
-  "is_abuser": false,
-  "is_datacenter": false,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.8
- },
  "86.53.110.160": {
   "asn_type": "isp",
   "checked": 1796702170,
@@ -2588,7 +2562,7 @@
  },
  "89.19.210.121": {
   "asn_type": "hosting",
-  "checked": 1796192560,
+  "checked": 1796831169,
   "company": "Timeweb, LLP",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2718,7 +2692,7 @@
  },
  "91.211.114.208": {
   "asn_type": "isp",
-  "checked": 1796192560,
+  "checked": 1796831169,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2809,7 +2783,7 @@
  },
  "94.228.161.150": {
   "asn_type": "hosting",
-  "checked": 1796192560,
+  "checked": 1796831169,
   "company": "NetCrafters OU",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2874,7 +2848,7 @@
  },
  "99.63.206.163": {
   "asn_type": "isp",
-  "checked": 1796192560,
+  "checked": 1796831169,
   "company": "AT&T Enterprises, LLC",
   "company_type": "isp",
   "is_abuser": false,

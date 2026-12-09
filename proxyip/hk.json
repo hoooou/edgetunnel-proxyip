@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:03:26Z",
+  "generated_at": "2026-12-09T15:45:54Z",
   "source": "https://zip.cm.edu.kg.cmliussss.net/all.json",
   "probe": "https://claude.ai/cdn-cgi/trace",
   "sites": [
@@ -23,49 +23,34 @@
   "min_up_mbps": 2.5,
   "results": [
     {
-      "proxyip": "45.202.248.172",
+      "proxyip": "45.38.60.153:2053",
       "colo": "HKG",
-      "delay_median_ms": 783.0,
-      "delay_max_ms": 844,
+      "delay_median_ms": 642.0,
+      "delay_max_ms": 768,
       "site_ttfb_s": [
-        0.94,
-        1.08,
-        0.77
+        0.82,
+        0.77,
+        0.68
       ],
-      "down_mbps": 21.9,
-      "up_mbps": 4.1,
-      "video_ttfb_s": 0.55,
-      "video_mbps": 10.3
+      "down_mbps": 28.3,
+      "up_mbps": 5.0,
+      "video_ttfb_s": 0.5,
+      "video_mbps": 12.9
     },
     {
       "proxyip": "47.239.4.246",
       "colo": "HKG",
-      "delay_median_ms": 779.0,
-      "delay_max_ms": 885,
+      "delay_median_ms": 642.0,
+      "delay_max_ms": 692,
       "site_ttfb_s": [
-        0.94,
-        1.14,
-        0.74
+        1.05,
+        0.77,
+        0.61
       ],
-      "down_mbps": 20.5,
-      "up_mbps": 3.7,
-      "video_ttfb_s": 0.51,
-      "video_mbps": 10.9
-    },
-    {
-      "proxyip": "219.76.13.177",
-      "colo": "HKG",
-      "delay_median_ms": 810.0,
-      "delay_max_ms": 869,
-      "site_ttfb_s": [
-        1.08,
-        0.86,
-        0.79
-      ],
-      "down_mbps": 20.8,
-      "up_mbps": 4.1,
-      "video_ttfb_s": 0.51,
-      "video_mbps": 12.7
+      "down_mbps": 27.0,
+      "up_mbps": 4.9,
+      "video_ttfb_s": 0.35,
+      "video_mbps": 15.5
     }
   ]
 }
