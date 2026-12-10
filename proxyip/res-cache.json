@@ -2222,6 +2222,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "82.117.245.166": {
+  "asn_type": "hosting",
+  "checked": 1796893771,
+  "company": "Private person",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "82.117.245.170": {
   "asn_type": "hosting",
   "checked": 1796702170,
