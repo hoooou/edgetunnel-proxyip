@@ -441,19 +441,6 @@
   "is_vpn": false,
   "purity": 100.0
  },
- "154.12.33.148": {
-  "asn_type": "hosting",
-  "checked": 1796469819,
-  "company": "NetLab Global",
-  "company_type": "business",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.96
- },
  "154.211.2.177": {
   "asn_type": "hosting",
   "checked": 1796702170,
@@ -1028,16 +1015,16 @@
  },
  "193.106.150.144": {
   "asn_type": "hosting",
-  "checked": 1796469819,
+  "checked": 1797096869,
   "company": "Inweb Ltd.",
-  "company_type": "isp",
+  "company_type": "hosting",
   "is_abuser": false,
-  "is_datacenter": false,
+  "is_datacenter": true,
   "is_mobile": false,
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 100.0
+  "purity": 99.61
  },
  "193.168.197.68": {
   "asn_type": "isp",
