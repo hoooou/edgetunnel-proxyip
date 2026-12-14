@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:02:18Z",
+  "generated_at": "2026-12-14T00:28:20Z",
   "source": "https://zip.cm.edu.kg.cmliussss.net/all.json",
   "probe": "https://claude.ai/cdn-cgi/trace",
   "sites": [
@@ -30,92 +30,32 @@
     {
       "proxyip": "201.50.115.20",
       "colo": "FRA",
-      "delay_median_ms": 1933.0,
-      "delay_max_ms": 2083,
+      "delay_median_ms": 1902.5,
+      "delay_max_ms": 1929,
       "site_ttfb_s": [
-        2.21,
-        2.0,
-        1.69
+        0.8,
+        2.01,
+        2.36
       ],
-      "down_mbps": 6.2,
-      "up_mbps": 2.4,
-      "video_ttfb_s": 0.41,
-      "video_mbps": 13.2
+      "down_mbps": 6.4,
+      "up_mbps": 2.9,
+      "video_ttfb_s": 0.6,
+      "video_mbps": 8.6
     },
     {
-      "proxyip": "178.157.15.73",
+      "proxyip": "84.51.54.101:2053",
       "colo": "AMS",
-      "delay_median_ms": 2039.5,
-      "delay_max_ms": 2293,
+      "delay_median_ms": 2074.0,
+      "delay_max_ms": 2256,
       "site_ttfb_s": [
-        1.92,
-        2.12,
-        1.74
-      ],
-      "down_mbps": 8.0,
-      "up_mbps": 3.9,
-      "video_ttfb_s": 0.5,
-      "video_mbps": 12.0
-    },
-    {
-      "proxyip": "212.115.103.222:8443",
-      "colo": "SOF",
-      "delay_median_ms": 1516.0,
-      "delay_max_ms": 1542,
-      "site_ttfb_s": [
-        1.64,
-        1.59,
-        1.66
-      ],
-      "down_mbps": 9.3,
-      "up_mbps": 2.0,
-      "video_ttfb_s": 0.42,
-      "video_mbps": 12.8
-    },
-    {
-      "proxyip": "155.103.69.91:8443",
-      "colo": "IST",
-      "delay_median_ms": 1619.0,
-      "delay_max_ms": 2016,
-      "site_ttfb_s": [
+        0.81,
         2.14,
-        2.15,
-        1.59
+        2.21
       ],
-      "down_mbps": 8.9,
-      "up_mbps": 2.0,
-      "video_ttfb_s": 0.56,
-      "video_mbps": 19.9
-    },
-    {
-      "proxyip": "5.180.32.101",
-      "colo": "IST",
-      "delay_median_ms": 1444.5,
-      "delay_max_ms": 1478,
-      "site_ttfb_s": [
-        1.62,
-        1.57,
-        1.98
-      ],
-      "down_mbps": 7.5,
-      "up_mbps": 2.0,
-      "video_ttfb_s": 0.44,
-      "video_mbps": 12.8
-    },
-    {
-      "proxyip": "87.120.106.70:8443",
-      "colo": "IST",
-      "delay_median_ms": 1591.0,
-      "delay_max_ms": 2004,
-      "site_ttfb_s": [
-        1.95,
-        1.73,
-        1.6
-      ],
-      "down_mbps": 8.5,
-      "up_mbps": 2.0,
-      "video_ttfb_s": 0.46,
-      "video_mbps": 11.9
+      "down_mbps": 6.1,
+      "up_mbps": 2.8,
+      "video_ttfb_s": 0.63,
+      "video_mbps": 8.2
     }
   ]
 }
