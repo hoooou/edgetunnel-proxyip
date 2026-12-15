@@ -1,7 +1,7 @@
 {
  "109.248.42.251": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Mastersoft S.R.L.",
   "company_type": "hosting",
   "is_abuser": false,
@@ -14,7 +14,7 @@
  },
  "113.20.6.195": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "5G NETWORK OPERATIONS PTY LTD",
   "company_type": "isp",
   "is_abuser": false,
@@ -23,11 +23,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.88
+  "purity": 99.9
  },
  "123.51.23.113": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "TELCOINABOX PTY LTD - network administrator",
   "company_type": "isp",
   "is_abuser": false,
@@ -36,11 +36,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.98
+  "purity": 99.99
  },
  "130.49.176.227": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -53,7 +53,7 @@
  },
  "130.49.178.104": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -66,7 +66,7 @@
  },
  "130.49.178.164": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -79,7 +79,7 @@
  },
  "130.49.179.159": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -92,7 +92,7 @@
  },
  "130.49.219.112": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -118,7 +118,7 @@
  },
  "132.243.204.84": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "365.partners INC",
   "company_type": "hosting",
   "is_abuser": false,
@@ -131,7 +131,7 @@
  },
  "138.124.102.224": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "AEZA GROUP LLC",
   "company_type": "hosting",
   "is_abuser": true,
@@ -144,7 +144,7 @@
  },
  "138.124.118.160": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "AEZA GROUP LLC",
   "company_type": "hosting",
   "is_abuser": true,
@@ -170,7 +170,7 @@
  },
  "138.124.30.16": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -179,7 +179,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.61
+  "purity": 100.0
  },
  "138.124.75.161": {
   "asn_type": "isp",
@@ -196,7 +196,7 @@
  },
  "138.124.80.13": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -209,7 +209,7 @@
  },
  "138.124.86.149": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -222,7 +222,7 @@
  },
  "138.124.87.163": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -233,22 +233,9 @@
   "is_vpn": false,
   "purity": 100.0
  },
- "138.249.8.78": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "GLB Bulut Teknolojisi Limited Sirketi",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.61
- },
  "140.174.50.208": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NTT America, Inc.",
   "company_type": "isp",
   "is_abuser": false,
@@ -274,21 +261,8 @@
  },
  "141.0.184.108": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Russian Federation",
-  "company_type": "business",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
- "141.11.187.33": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "Company 64d3452fEn9ztAmd",
   "company_type": "business",
   "is_abuser": false,
   "is_datacenter": true,
@@ -300,7 +274,7 @@
  },
  "141.11.21.44": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Company 64d3452fEn9ztAmd",
   "company_type": "business",
   "is_abuser": false,
@@ -313,7 +287,7 @@
  },
  "141.98.87.145": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -339,7 +313,20 @@
  },
  "143.20.160.17": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
+  "company": "Company 64d3458brTzt8gEz",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
+ "143.20.160.195": {
+  "asn_type": "hosting",
+  "checked": 1797347595,
   "company": "Company 64d3458brTzt8gEz",
   "company_type": "business",
   "is_abuser": false,
@@ -376,19 +363,6 @@
   "is_vpn": false,
   "purity": 100.0
  },
- "147.45.221.224": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
-  "company_type": "hosting",
-  "is_abuser": true,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 98.83
- },
  "151.245.139.125": {
   "asn_type": "hosting",
   "checked": 1796763861,
@@ -404,7 +378,7 @@
  },
  "151.245.140.223": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "HOSTKEY B.V.",
   "company_type": "hosting",
   "is_abuser": false,
@@ -428,22 +402,9 @@
   "is_vpn": false,
   "purity": 100.0
  },
- "154.211.2.177": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "BitCommand LLC",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.61
- },
  "154.29.150.164": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NetLab",
   "company_type": "business",
   "is_abuser": false,
@@ -452,11 +413,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.93
+  "purity": 99.9
  },
  "154.29.150.41": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NetLab",
   "company_type": "business",
   "is_abuser": false,
@@ -465,11 +426,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.93
+  "purity": 99.9
  },
  "154.29.154.17": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NetLab",
   "company_type": "business",
   "is_abuser": false,
@@ -478,24 +439,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.93
- },
- "154.7.183.116": {
-  "asn_type": "isp",
-  "checked": 1796702170,
-  "company": "NetLab Global",
-  "company_type": "isp",
-  "is_abuser": false,
-  "is_datacenter": false,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
+  "purity": 99.9
  },
  "154.9.243.154": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NetLab",
   "company_type": "business",
   "is_abuser": false,
@@ -504,11 +452,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.93
+  "purity": 99.95
  },
  "155.117.127.191": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Company 64d3452fEn9ztAmd",
   "company_type": "business",
   "is_abuser": false,
@@ -521,7 +469,7 @@
  },
  "165.245.217.16": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "DigitalOcean, LLC",
   "company_type": "hosting",
   "is_abuser": false,
@@ -530,11 +478,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 98.94
+  "purity": 98.9
  },
  "167.17.69.166": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBALTELEHOST Corp.",
   "company_type": "hosting",
   "is_abuser": false,
@@ -543,11 +491,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 98.19
+  "purity": 98.1
  },
  "170.23.108.215": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Servers.com, Inc.",
   "company_type": "hosting",
   "is_abuser": false,
@@ -560,7 +508,7 @@
  },
  "171.22.16.201": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -573,7 +521,7 @@
  },
  "171.22.16.237": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -586,8 +534,8 @@
  },
  "172.117.126.136": {
   "asn_type": "isp",
-  "checked": 1796702170,
-  "company": "Charter Communications Inc",
+  "checked": 1797347595,
+  "company": "Charter Communications LLC",
   "company_type": "isp",
   "is_abuser": false,
   "is_datacenter": false,
@@ -599,8 +547,8 @@
  },
  "174.108.80.25": {
   "asn_type": "isp",
-  "checked": 1796702170,
-  "company": "Charter Communications Inc",
+  "checked": 1797347595,
+  "company": "Charter Communications LLC",
   "company_type": "isp",
   "is_abuser": false,
   "is_datacenter": false,
@@ -612,7 +560,7 @@
  },
  "176.117.78.41": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NETH LTD",
   "company_type": "hosting",
   "is_abuser": false,
@@ -621,7 +569,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.8
+  "purity": 99.9
  },
  "176.124.203.87": {
   "asn_type": "hosting",
@@ -649,22 +597,9 @@
   "is_vpn": false,
   "purity": 100.0
  },
- "178.17.49.151": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "WAIcore Ltd",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
  "178.17.53.10": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -675,22 +610,9 @@
   "is_vpn": false,
   "purity": 98.83
  },
- "178.17.61.156": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "WAIcore Ltd",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.22
- },
  "178.253.23.221": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Timeweb, LLP",
   "company_type": "hosting",
   "is_abuser": false,
@@ -716,7 +638,7 @@
  },
  "185.10.18.238": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "VIRTUA SYSTEMS SAS",
   "company_type": "hosting",
   "is_abuser": false,
@@ -729,7 +651,7 @@
  },
  "185.10.18.88": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "VIRTUA SYSTEMS SAS",
   "company_type": "hosting",
   "is_abuser": false,
@@ -742,7 +664,7 @@
  },
  "185.114.48.176": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "ClearStack B.V.",
   "company_type": "hosting",
   "is_abuser": false,
@@ -755,7 +677,7 @@
  },
  "185.125.202.197": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "lease for Timeweb",
   "company_type": "hosting",
   "is_abuser": false,
@@ -764,7 +686,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.8
+  "purity": 100.0
  },
  "185.138.88.7": {
   "asn_type": "hosting",
@@ -807,7 +729,7 @@
  },
  "185.209.82.152": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Virtuozzo International GmbH",
   "company_type": "hosting",
   "is_abuser": false,
@@ -846,7 +768,7 @@
  },
  "185.234.100.40": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Jogcorp SAS",
   "company_type": "hosting",
   "is_abuser": false,
@@ -859,7 +781,7 @@
  },
  "185.234.100.41": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Jogcorp SAS",
   "company_type": "hosting",
   "is_abuser": false,
@@ -872,7 +794,7 @@
  },
  "185.236.20.87": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -896,22 +818,9 @@
   "is_vpn": false,
   "purity": 100.0
  },
- "185.236.26.208": {
-  "asn_type": "isp",
-  "checked": 1796702170,
-  "company": "Huize Holdings LLC",
-  "company_type": "hosting",
-  "is_abuser": true,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
  "185.237.234.67": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Raiola Networks S.L.",
   "company_type": "hosting",
   "is_abuser": false,
@@ -924,7 +833,7 @@
  },
  "185.58.115.45": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -948,22 +857,9 @@
   "is_vpn": false,
   "purity": 100.0
  },
- "188.137.228.103": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "Podaon SIA",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
  "188.253.25.212": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "SIA VEESP",
   "company_type": "hosting",
   "is_abuser": false,
@@ -974,22 +870,9 @@
   "is_vpn": false,
   "purity": 99.9
  },
- "188.92.28.24": {
-  "asn_type": "isp",
-  "checked": 1796702170,
-  "company": "Baykov Ilya Sergeevich",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
  "192.145.29.34": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1015,7 +898,7 @@
  },
  "193.168.197.68": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1028,7 +911,7 @@
  },
  "193.168.198.220": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1041,7 +924,7 @@
  },
  "193.168.199.94": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1051,19 +934,6 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 100.0
- },
- "193.38.235.100": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "ALEKSEI FEDOROV PR KRUSEVAC",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.61
  },
  "193.38.235.236": {
   "asn_type": "hosting",
@@ -1080,7 +950,7 @@
  },
  "193.42.60.24": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "RackNerd LLC France Datacenter:",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1106,7 +976,7 @@
  },
  "193.47.60.247": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1119,7 +989,7 @@
  },
  "194.48.140.83": {
   "asn_type": "government",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Individual Entrepreneur Anton Levin",
   "company_type": "business",
   "is_abuser": false,
@@ -1130,22 +1000,9 @@
   "is_vpn": false,
   "purity": 99.61
  },
- "194.5.65.61": {
-  "asn_type": "isp",
-  "checked": 1796702170,
-  "company": "Huize Holdings LLC",
-  "company_type": "hosting",
-  "is_abuser": true,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.61
- },
  "194.5.97.100": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "WebHorizon IT Broadband Limited",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1158,7 +1015,7 @@
  },
  "194.5.97.8": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "WebHorizon IT Broadband Limited",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1171,7 +1028,7 @@
  },
  "194.5.98.83": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "WebHorizon IT Broadband Limited",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1179,12 +1036,12 @@
   "is_mobile": false,
   "is_proxy": false,
   "is_tor": false,
-  "is_vpn": true,
+  "is_vpn": false,
   "purity": 100.0
  },
  "194.59.245.245": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "BEAFORT LIMITED",
   "company_type": "business",
   "is_abuser": false,
@@ -1210,7 +1067,7 @@
  },
  "194.76.173.22": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Invermae Solutions SL",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1223,7 +1080,7 @@
  },
  "195.133.17.18": {
   "asn_type": "government",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Individual Entrepreneur Anton Levin",
   "company_type": "business",
   "is_abuser": false,
@@ -1249,7 +1106,7 @@
  },
  "195.133.65.202": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "CHSL ONE LTD",
   "company_type": "hosting",
   "is_abuser": true,
@@ -1262,7 +1119,7 @@
  },
  "195.133.65.232": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "CHSL ONE LTD",
   "company_type": "hosting",
   "is_abuser": true,
@@ -1275,7 +1132,7 @@
  },
  "195.133.65.83": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "CHSL ONE LTD",
   "company_type": "hosting",
   "is_abuser": true,
@@ -1288,7 +1145,7 @@
  },
  "195.133.79.30": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NKtelecom INC",
   "company_type": "hosting",
   "is_abuser": true,
@@ -1314,7 +1171,7 @@
  },
  "195.200.28.88": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "SERVERS TECH FZCO",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1327,7 +1184,7 @@
  },
  "195.93.244.10": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1353,20 +1210,7 @@
  },
  "195.96.156.240": {
   "asn_type": "government",
-  "checked": 1796702170,
-  "company": "Individual Entrepreneur Anton Levin",
-  "company_type": "business",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
- "195.96.156.29": {
-  "asn_type": "government",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Individual Entrepreneur Anton Levin",
   "company_type": "business",
   "is_abuser": false,
@@ -1392,7 +1236,7 @@
  },
  "201.10.80.72": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBALTECH LLC",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1405,7 +1249,7 @@
  },
  "202.71.14.238": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "moula world llc",
   "company_type": "business",
   "is_abuser": false,
@@ -1418,29 +1262,16 @@
  },
  "212.113.112.239": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "AS216127 DE iPv4",
   "company_type": "business",
   "is_abuser": true,
   "is_datacenter": true,
   "is_mobile": false,
-  "is_proxy": false,
+  "is_proxy": true,
   "is_tor": false,
   "is_vpn": false,
   "purity": 100.0
- },
- "212.87.222.32": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
-  "company_type": "hosting",
-  "is_abuser": true,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.22
  },
  "213.108.2.225": {
   "asn_type": "isp",
@@ -1457,7 +1288,7 @@
  },
  "213.165.58.111": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "WAIcore Ltd",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1466,37 +1297,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 100.0
- },
- "213.176.119.213": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "NetCrafters OU",
-  "company_type": "hosting",
-  "is_abuser": true,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
- "213.176.17.62": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
-  "company_type": "hosting",
-  "is_abuser": true,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
+  "purity": 99.61
  },
  "213.176.18.108": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -1522,7 +1327,7 @@
  },
  "217.154.53.220": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "IONOS SE",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1548,7 +1353,7 @@
  },
  "217.179.49.153": {
   "asn_type": "government",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "VDSKA FL1",
   "company_type": "business",
   "is_abuser": false,
@@ -1561,7 +1366,7 @@
  },
  "217.179.49.227": {
   "asn_type": "government",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "VDSKA FL1",
   "company_type": "business",
   "is_abuser": false,
@@ -1574,7 +1379,7 @@
  },
  "217.60.7.231": {
   "asn_type": "business",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "CGI GLOBAL LIMITED",
   "company_type": "business",
   "is_abuser": false,
@@ -1583,11 +1388,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.61
+  "purity": 99.22
  },
  "217.65.79.122": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "ALEKSEI FEDOROV PR KRUSEVAC",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1600,7 +1405,7 @@
  },
  "23.128.36.44": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Red Team LTD",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1613,7 +1418,7 @@
  },
  "24.141.96.92": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Cogeco Cable Canada Inc.",
   "company_type": "isp",
   "is_abuser": false,
@@ -1626,7 +1431,7 @@
  },
  "27.123.246.131": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Michael Sebastian Schinzel trading as IP-Projects GmbH & Co. KG",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1652,7 +1457,7 @@
  },
  "38.242.229.125": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Contabo GmbH",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1661,7 +1466,7 @@
   "is_proxy": true,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.88
+  "purity": 99.91
  },
  "45.10.166.101": {
   "asn_type": "isp",
@@ -1691,7 +1496,7 @@
  },
  "45.133.16.41": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "ITGLOBAL NL LIR Administrators",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1704,7 +1509,7 @@
  },
  "45.133.17.27": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "ITGLOBAL NL LIR Administrators",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1717,7 +1522,7 @@
  },
  "45.138.100.73": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1730,7 +1535,7 @@
  },
  "45.144.172.33": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baxet Group Inc.",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1756,7 +1561,7 @@
  },
  "45.151.233.211": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1769,7 +1574,7 @@
  },
  "45.155.54.115": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "ibcs fr",
   "company_type": "business",
   "is_abuser": false,
@@ -1782,7 +1587,7 @@
  },
  "45.82.13.135": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -1808,7 +1613,7 @@
  },
  "45.88.77.143": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Podaon SIA",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1821,7 +1626,7 @@
  },
  "45.95.174.50": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "RackNerd LLC France Datacenter:",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1847,7 +1652,7 @@
  },
  "46.249.100.111": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Deployish Limited",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1856,46 +1661,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 100.0
- },
- "46.249.103.176": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "Deployish Limited",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
- "46.249.99.199": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "Deployish Limited",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.61
- },
- "5.10.251.122": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "LUMADOCK LTD",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.61
+  "purity": 99.9
  },
  "5.175.236.36": {
   "asn_type": "isp",
@@ -1912,7 +1678,7 @@
  },
  "5.175.236.53": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NyaNet",
   "company_type": "business",
   "is_abuser": false,
@@ -1925,7 +1691,7 @@
  },
  "5.175.236.54": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NyaNet",
   "company_type": "business",
   "is_abuser": false,
@@ -1951,7 +1717,7 @@
  },
  "5.253.189.215": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NKtelecom INC",
   "company_type": "hosting",
   "is_abuser": true,
@@ -1977,7 +1743,7 @@
  },
  "5.39.249.167": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Ilia Baikov",
   "company_type": "business",
   "is_abuser": false,
@@ -2001,22 +1767,9 @@
   "is_vpn": false,
   "purity": 99.95
  },
- "50.35.41.6": {
-  "asn_type": "isp",
-  "checked": 1796702170,
-  "company": "Ziply Fiber",
-  "company_type": "isp",
-  "is_abuser": false,
-  "is_datacenter": false,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.99
- },
  "62.251.108.251": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Customers",
   "company_type": "business",
   "is_abuser": false,
@@ -2042,7 +1795,7 @@
  },
  "62.60.251.214": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NetCrafters OU",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2068,7 +1821,7 @@
  },
  "66.163.118.177": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GTHost",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2077,11 +1830,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.02
+  "purity": 99.05
  },
  "66.226.145.131": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Mammoth Media Pty Ltd",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2094,7 +1847,7 @@
  },
  "71.168.153.36": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Verizon Business",
   "company_type": "isp",
   "is_abuser": false,
@@ -2103,7 +1856,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.98
+  "purity": 99.99
  },
  "77.74.123.153": {
   "asn_type": "hosting",
@@ -2120,7 +1873,7 @@
  },
  "78.153.139.20": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2133,7 +1886,7 @@
  },
  "79.110.48.71": {
   "asn_type": "government",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Individual Entrepreneur Anton Levin",
   "company_type": "business",
   "is_abuser": false,
@@ -2159,7 +1912,7 @@
  },
  "81.19.139.158": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2198,7 +1951,7 @@
  },
  "82.115.6.21": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "SIA VEESP",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2224,7 +1977,7 @@
  },
  "82.117.245.170": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Private person",
   "company_type": "business",
   "is_abuser": false,
@@ -2237,7 +1990,7 @@
  },
  "82.21.117.137": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "HOSTKEY B.V.",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2261,22 +2014,9 @@
   "is_vpn": false,
   "purity": 100.0
  },
- "82.26.150.163": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "HOSTKEY B.V.",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.61
- },
  "82.64.120.239": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Free SAS",
   "company_type": "isp",
   "is_abuser": false,
@@ -2289,7 +2029,7 @@
  },
  "83.147.216.170": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NetCrafters OU",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2315,7 +2055,7 @@
  },
  "83.219.249.208": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2328,7 +2068,7 @@
  },
  "84.19.3.83": {
   "asn_type": "government",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Individual Entrepreneur Anton Levin",
   "company_type": "business",
   "is_abuser": false,
@@ -2341,7 +2081,7 @@
  },
  "84.234.17.132": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Infomaniak Network SA",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2380,7 +2120,7 @@
  },
  "86.53.110.160": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GTT-CUSTOMER",
   "company_type": "isp",
   "is_abuser": false,
@@ -2406,7 +2146,7 @@
  },
  "87.120.222.168": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2432,7 +2172,7 @@
  },
  "87.120.92.172": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "WAIcore Ltd",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2458,7 +2198,7 @@
  },
  "87.251.87.213": {
   "asn_type": "business",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "nuxt.cloud hosting provider",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2471,20 +2211,7 @@
  },
  "88.216.60.108": {
   "asn_type": "hosting",
-  "checked": 1796702170,
-  "company": "Company 64d34573Gz9YjyWz",
-  "company_type": "business",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
- "88.216.60.68": {
-  "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Company 64d34573Gz9YjyWz",
   "company_type": "business",
   "is_abuser": false,
@@ -2510,7 +2237,7 @@
  },
  "89.110.71.35": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "SERVERS TECH FZCO",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2523,7 +2250,7 @@
  },
  "89.125.76.10": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baxet Group Inc.",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2536,7 +2263,7 @@
  },
  "89.125.95.85": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Baxet",
   "company_type": "business",
   "is_abuser": false,
@@ -2549,7 +2276,7 @@
  },
  "89.19.209.6": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Timeweb, LLP",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2575,7 +2302,7 @@
  },
  "89.19.214.216": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Timeweb, LLP",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2601,7 +2328,7 @@
  },
  "89.213.171.222": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Company 65005c7aBb90Dt04",
   "company_type": "business",
   "is_abuser": false,
@@ -2614,7 +2341,7 @@
  },
  "89.34.167.181": {
   "asn_type": "isp",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "Hyperoptic Ltd",
   "company_type": "isp",
   "is_abuser": false,
@@ -2627,7 +2354,7 @@
  },
  "89.42.142.219": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "SERVA ONE LTD",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2640,7 +2367,7 @@
  },
  "91.184.243.7": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "AEZA GROUP LLC",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2653,7 +2380,7 @@
  },
  "91.186.213.30": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NetCrafters OU",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2662,11 +2389,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 100.0
+  "purity": 99.61
  },
  "91.186.213.42": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NetCrafters OU",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2675,11 +2402,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 100.0
+  "purity": 99.61
  },
  "91.186.217.49": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NetCrafters OU",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2718,7 +2445,7 @@
  },
  "93.115.172.130": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "moula world llc",
   "company_type": "business",
   "is_abuser": false,
@@ -2727,11 +2454,11 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 98.83
+  "purity": 99.22
  },
  "93.115.175.158": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "CHSL ONE LTD",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2744,36 +2471,10 @@
  },
  "93.88.205.184": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NKtelecom INC",
   "company_type": "hosting",
   "is_abuser": true,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
- "94.177.51.17": {
-  "asn_type": "government",
-  "checked": 1796702170,
-  "company": "Individual Entrepreneur Anton Levin",
-  "company_type": "business",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
- "94.177.51.175": {
-  "asn_type": "government",
-  "checked": 1796702170,
-  "company": "Individual Entrepreneur Anton Levin",
-  "company_type": "business",
-  "is_abuser": false,
   "is_datacenter": true,
   "is_mobile": false,
   "is_proxy": false,
@@ -2796,7 +2497,7 @@
  },
  "94.228.168.228": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "NetCrafters OU",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2809,7 +2510,7 @@
  },
  "95.140.154.46": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "lease for Timeweb",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2822,7 +2523,7 @@
  },
  "95.85.230.15": {
   "asn_type": "hosting",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "WAIcore Ltd",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2835,7 +2536,7 @@
  },
  "95.85.252.115": {
   "asn_type": "business",
-  "checked": 1796702170,
+  "checked": 1797347595,
   "company": "1Cent Host",
   "company_type": "hosting",
   "is_abuser": false,
