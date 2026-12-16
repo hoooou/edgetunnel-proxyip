@@ -233,6 +233,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "138.249.8.78": {
+  "asn_type": "hosting",
+  "checked": 1797460152,
+  "company": "GLB Bulut Teknolojisi Limited Sirketi",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "140.174.50.208": {
   "asn_type": "hosting",
   "checked": 1797347595,
@@ -651,7 +664,7 @@
  },
  "178.83.203.218": {
   "asn_type": "hosting",
-  "checked": 1796831169,
+  "checked": 1797460152,
   "company": "Company 670ebe0bT3WPiqu2",
   "company_type": "business",
   "is_abuser": false,
@@ -768,7 +781,7 @@
  },
  "185.221.223.198": {
   "asn_type": "hosting",
-  "checked": 1796831169,
+  "checked": 1797460152,
   "company": "HZ NA68",
   "company_type": "business",
   "is_abuser": false,
@@ -781,7 +794,7 @@
  },
  "185.234.100.241": {
   "asn_type": "hosting",
-  "checked": 1796831169,
+  "checked": 1797460152,
   "company": "Jogcorp SAS",
   "company_type": "hosting",
   "is_abuser": false,
@@ -987,10 +1000,10 @@
   "is_vpn": false,
   "purity": 100.0
  },
- "193.38.235.236": {
+ "193.42.60.24": {
   "asn_type": "hosting",
-  "checked": 1796831169,
-  "company": "ALEKSEI FEDOROV PR KRUSEVAC",
+  "checked": 1797347595,
+  "company": "RackNerd LLC France Datacenter:",
   "company_type": "hosting",
   "is_abuser": false,
   "is_datacenter": true,
@@ -998,12 +1011,12 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.61
+  "purity": 100.0
  },
- "193.42.60.24": {
-  "asn_type": "hosting",
-  "checked": 1797347595,
-  "company": "RackNerd LLC France Datacenter:",
+ "193.47.60.233": {
+  "asn_type": "isp",
+  "checked": 1797460152,
+  "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
   "is_datacenter": true,
@@ -1145,7 +1158,7 @@
  },
  "195.133.44.21": {
   "asn_type": "hosting",
-  "checked": 1796831169,
+  "checked": 1797460152,
   "company": "GLB Bulut Teknolojisi Limited Sirketi",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1288,7 +1301,7 @@
  },
  "2.7.113.69": {
   "asn_type": "isp",
-  "checked": 1796831169,
+  "checked": 1797460152,
   "company": "POP GRE",
   "company_type": "business",
   "is_abuser": false,
@@ -1418,7 +1431,7 @@
  },
  "216.57.106.100": {
   "asn_type": "hosting",
-  "checked": 1796831169,
+  "checked": 1797460152,
   "company": "Timeweb, LLP",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1444,7 +1457,7 @@
  },
  "217.179.48.74": {
   "asn_type": "government",
-  "checked": 1796831169,
+  "checked": 1797460152,
   "company": "VDSKA NL1",
   "company_type": "business",
   "is_abuser": false,
@@ -1925,7 +1938,7 @@
  },
  "66.163.118.13": {
   "asn_type": "hosting",
-  "checked": 1796831169,
+  "checked": 1797460152,
   "company": "GTHost",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1934,7 +1947,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.02
+  "purity": 99.05
  },
  "66.163.118.177": {
   "asn_type": "hosting",
@@ -2044,6 +2057,19 @@
   "asn_type": "hosting",
   "checked": 1797413153,
   "company": "Timeweb, LLP",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
+ "82.115.4.65": {
+  "asn_type": "hosting",
+  "checked": 1797460152,
+  "company": "SIA VEESP",
   "company_type": "hosting",
   "is_abuser": false,
   "is_datacenter": true,
@@ -2326,6 +2352,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "88.216.60.68": {
+  "asn_type": "hosting",
+  "checked": 1797460152,
+  "company": "Company 64d34573Gz9YjyWz",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "88.218.76.29": {
   "asn_type": "hosting",
   "checked": 1797413153,
@@ -2393,7 +2432,7 @@
  },
  "89.19.210.121": {
   "asn_type": "hosting",
-  "checked": 1796831169,
+  "checked": 1797460152,
   "company": "Timeweb, LLP",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2402,7 +2441,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.61
+  "purity": 100.0
  },
  "89.19.214.216": {
   "asn_type": "hosting",
@@ -2523,7 +2562,7 @@
  },
  "91.211.114.208": {
   "asn_type": "isp",
-  "checked": 1796831169,
+  "checked": 1797460152,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2577,19 +2616,6 @@
   "asn_type": "hosting",
   "checked": 1797347595,
   "company": "NKtelecom INC",
-  "company_type": "hosting",
-  "is_abuser": true,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
- "94.228.161.150": {
-  "asn_type": "hosting",
-  "checked": 1796831169,
-  "company": "NetCrafters OU",
   "company_type": "hosting",
   "is_abuser": true,
   "is_datacenter": true,
@@ -2653,7 +2679,7 @@
  },
  "99.63.206.163": {
   "asn_type": "isp",
-  "checked": 1796831169,
+  "checked": 1797460152,
   "company": "AT&T Enterprises, LLC",
   "company_type": "isp",
   "is_abuser": false,
