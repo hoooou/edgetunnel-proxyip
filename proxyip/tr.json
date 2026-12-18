@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:31:31Z",
+  "generated_at": "2026-12-18T00:05:49Z",
   "source": "https://zip.cm.edu.kg.cmliussss.net/all.json",
   "probe": "https://claude.ai/cdn-cgi/trace",
   "sites": [
@@ -21,7 +21,7 @@
   ],
   "min_keep": 2,
   "tested": 20,
-  "alive": 18,
+  "alive": 19,
   "down_url": "https://registry.npmjs.org/typescript/-/typescript-5.6.3.tgz",
   "up_url": "https://cdnjs.cloudflare.com/",
   "min_down_mbps": 6.0,
@@ -30,47 +30,32 @@
     {
       "proxyip": "84.51.54.101:2053",
       "colo": "AMS",
-      "delay_median_ms": 1977.5,
-      "delay_max_ms": 2262,
+      "delay_median_ms": 2175.0,
+      "delay_max_ms": 2449,
       "site_ttfb_s": [
-        2.22,
-        2.38,
-        1.89
+        2.17,
+        2.42,
+        2.4
       ],
-      "down_mbps": 7.4,
-      "up_mbps": 2.8,
-      "video_ttfb_s": 0.73,
-      "video_mbps": 8.0
+      "down_mbps": 7.6,
+      "up_mbps": 3.1,
+      "video_ttfb_s": 0.94,
+      "video_mbps": 7.2
     },
     {
       "proxyip": "201.50.115.20",
       "colo": "FRA",
-      "delay_median_ms": 2014.5,
-      "delay_max_ms": 2294,
+      "delay_median_ms": 2262.0,
+      "delay_max_ms": 2459,
       "site_ttfb_s": [
-        0.78,
-        2.07,
-        1.9
+        2.55,
+        2.23,
+        1.97
       ],
-      "down_mbps": 6.0,
-      "up_mbps": 2.7,
-      "video_ttfb_s": 0.71,
-      "video_mbps": 8.0
-    },
-    {
-      "proxyip": "178.157.15.73",
-      "colo": "AMS",
-      "delay_median_ms": 2145.5,
-      "delay_max_ms": 2462,
-      "site_ttfb_s": [
-        2.57,
-        1.99,
-        1.91
-      ],
-      "down_mbps": 7.3,
-      "up_mbps": 2.5,
+      "down_mbps": 8.0,
+      "up_mbps": 3.8,
       "video_ttfb_s": 0.85,
-      "video_mbps": 7.7
+      "video_mbps": 7.6
     }
   ]
 }
