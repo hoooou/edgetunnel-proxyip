@@ -157,7 +157,7 @@
  },
  "138.124.2.178": {
   "asn_type": "isp",
-  "checked": 1797040937,
+  "checked": 1797670162,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -378,7 +378,7 @@
  },
  "143.20.165.183": {
   "asn_type": "hosting",
-  "checked": 1797040937,
+  "checked": 1797670162,
   "company": "Company 64d3458brTzt8gEz",
   "company_type": "business",
   "is_abuser": false,
@@ -2182,19 +2182,6 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 99.61
- },
- "83.147.254.63": {
-  "asn_type": "hosting",
-  "checked": 1797040937,
-  "company": "NetCrafters OU",
-  "company_type": "hosting",
-  "is_abuser": true,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
  },
  "83.219.249.208": {
   "asn_type": "isp",
