@@ -220,6 +220,19 @@
   "is_vpn": false,
   "purity": 99.22
  },
+ "138.124.87.163": {
+  "asn_type": "isp",
+  "checked": 1797987451,
+  "company": "Baykov Ilya Sergeevich",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "138.249.8.78": {
   "asn_type": "hosting",
   "checked": 1797460152,
@@ -544,6 +557,19 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 99.98
+ },
+ "174.108.80.25": {
+  "asn_type": "isp",
+  "checked": 1797987451,
+  "company": "Charter Communications LLC",
+  "company_type": "isp",
+  "is_abuser": false,
+  "is_datacenter": false,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.99
  },
  "176.117.78.41": {
   "asn_type": "hosting",
@@ -1234,6 +1260,19 @@
   "is_vpn": false,
   "purity": 99.22
  },
+ "212.113.112.239": {
+  "asn_type": "hosting",
+  "checked": 1797987451,
+  "company": "AS216127 DE iPv4",
+  "company_type": "business",
+  "is_abuser": true,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": true,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "212.87.222.32": {
   "asn_type": "hosting",
   "checked": 1797413153,
@@ -1610,6 +1649,19 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 100.0
+ },
+ "45.95.174.50": {
+  "asn_type": "hosting",
+  "checked": 1797987451,
+  "company": "RackNerd LLC France Datacenter:",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.8
  },
  "46.249.100.111": {
   "asn_type": "hosting",
@@ -2027,6 +2079,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "84.19.3.83": {
+  "asn_type": "government",
+  "checked": 1797987451,
+  "company": "Individual Entrepreneur Anton Levin",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "84.234.17.132": {
   "asn_type": "hosting",
   "checked": 1797972029,
@@ -2082,6 +2147,19 @@
  "87.120.222.125": {
   "asn_type": "hosting",
   "checked": 1797413153,
+  "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+  "company_type": "hosting",
+  "is_abuser": true,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.61
+ },
+ "87.120.222.168": {
+  "asn_type": "hosting",
+  "checked": 1797987451,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -2410,6 +2488,19 @@
   "company": "NetCrafters OU",
   "company_type": "hosting",
   "is_abuser": true,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
+ "95.85.252.115": {
+  "asn_type": "business",
+  "checked": 1797987451,
+  "company": "1Cent Host",
+  "company_type": "hosting",
+  "is_abuser": false,
   "is_datacenter": true,
   "is_mobile": false,
   "is_proxy": false,
