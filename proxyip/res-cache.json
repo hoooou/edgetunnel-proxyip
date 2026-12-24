@@ -311,6 +311,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "142.228.52.77": {
+  "asn_type": "hosting",
+  "checked": 1798105245,
+  "company": "ASPB Ltd.",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "143.20.160.17": {
   "asn_type": "hosting",
   "checked": 1797972029,
@@ -376,6 +389,19 @@
   "is_vpn": false,
   "purity": 98.83
  },
+ "151.245.139.125": {
+  "asn_type": "hosting",
+  "checked": 1798105245,
+  "company": "HOSTKEY B.V.",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "151.245.140.223": {
   "asn_type": "hosting",
   "checked": 1797972029,
@@ -440,6 +466,19 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 99.93
+ },
+ "154.83.186.24": {
+  "asn_type": "business",
+  "checked": 1798105245,
+  "company": "Global Profit LLC",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.22
  },
  "155.117.127.191": {
   "asn_type": "hosting",
@@ -768,7 +807,7 @@
  },
  "185.236.26.136": {
   "asn_type": "isp",
-  "checked": 1797498370,
+  "checked": 1798105245,
   "company": "Huize Holdings LLC",
   "company_type": "hosting",
   "is_abuser": true,
@@ -1130,6 +1169,19 @@
   "is_vpn": false,
   "purity": 99.22
  },
+ "195.93.244.10": {
+  "asn_type": "isp",
+  "checked": 1798105245,
+  "company": "Baykov Ilya Sergeevich",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "195.96.156.121": {
   "asn_type": "government",
   "checked": 1798057296,
@@ -1272,6 +1324,19 @@
   "is_tor": false,
   "is_vpn": false,
   "purity": 98.83
+ },
+ "216.107.139.19": {
+  "asn_type": "hosting",
+  "checked": 1798105245,
+  "company": "Private Customer",
+  "company_type": "business",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
  },
  "216.57.106.100": {
   "asn_type": "hosting",
@@ -1587,7 +1652,7 @@
  },
  "46.249.103.176": {
   "asn_type": "hosting",
-  "checked": 1797498370,
+  "checked": 1798105245,
   "company": "Deployish Limited",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1596,7 +1661,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.9
+  "purity": 99.8
  },
  "5.10.251.122": {
   "asn_type": "hosting",

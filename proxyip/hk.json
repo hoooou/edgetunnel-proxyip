@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:03:31Z",
+  "generated_at": "2026-12-24T09:41:02Z",
   "source": "https://zip.cm.edu.kg.cmliussss.net/all.json",
   "probe": "https://claude.ai/cdn-cgi/trace",
   "sites": [
@@ -23,64 +23,49 @@
   "min_up_mbps": 2.5,
   "results": [
     {
-      "proxyip": "43.161.233.40:8443",
-      "colo": "HKG",
-      "delay_median_ms": 801.5,
-      "delay_max_ms": 824,
-      "site_ttfb_s": [
-        0.76,
-        0.94,
-        0.81
-      ],
-      "down_mbps": 23.3,
-      "up_mbps": 4.5,
-      "video_ttfb_s": 0.59,
-      "video_mbps": 11.3
-    },
-    {
-      "proxyip": "185.132.125.163",
-      "colo": "HKG",
-      "delay_median_ms": 828.0,
-      "delay_max_ms": 892,
-      "site_ttfb_s": [
-        0.73,
-        1.04,
-        0.67
-      ],
-      "down_mbps": 26.5,
-      "up_mbps": 5.0,
-      "video_ttfb_s": 0.56,
-      "video_mbps": 11.3
-    },
-    {
       "proxyip": "47.239.4.246",
       "colo": "HKG",
-      "delay_median_ms": 885.5,
-      "delay_max_ms": 1026,
+      "delay_median_ms": 903.0,
+      "delay_max_ms": 1021,
       "site_ttfb_s": [
-        0.82,
-        1.15,
-        0.95
+        0.9,
+        1.02,
+        0.88
       ],
-      "down_mbps": 22.6,
-      "up_mbps": 4.5,
-      "video_ttfb_s": 0.54,
-      "video_mbps": 12.1
+      "down_mbps": 17.4,
+      "up_mbps": 3.6,
+      "video_ttfb_s": 0.68,
+      "video_mbps": 9.6
     },
     {
-      "proxyip": "219.76.13.166",
+      "proxyip": "45.202.248.172",
       "colo": "HKG",
-      "delay_median_ms": 943.0,
-      "delay_max_ms": 957,
+      "delay_median_ms": 934.5,
+      "delay_max_ms": 1068,
       "site_ttfb_s": [
-        0.7,
-        0.88,
-        0.7
+        0.97,
+        1.12,
+        0.86
       ],
-      "down_mbps": 22.3,
-      "up_mbps": 3.5,
-      "video_ttfb_s": 0.54,
-      "video_mbps": 12.0
+      "down_mbps": 18.0,
+      "up_mbps": 4.0,
+      "video_ttfb_s": 0.67,
+      "video_mbps": 9.7
+    },
+    {
+      "proxyip": "43.161.233.40:8443",
+      "colo": "HKG",
+      "delay_median_ms": 949.0,
+      "delay_max_ms": 1040,
+      "site_ttfb_s": [
+        0.89,
+        0.99,
+        0.94
+      ],
+      "down_mbps": 18.5,
+      "up_mbps": 3.6,
+      "video_ttfb_s": 0.69,
+      "video_mbps": 9.2
     }
   ]
 }
