@@ -222,7 +222,7 @@
  },
  "138.249.8.78": {
   "asn_type": "hosting",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "GLB Bulut Teknolojisi Limited Sirketi",
   "company_type": "hosting",
   "is_abuser": false,
@@ -586,7 +586,7 @@
  },
  "178.83.203.218": {
   "asn_type": "hosting",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "Company 670ebe0bT3WPiqu2",
   "company_type": "business",
   "is_abuser": false,
@@ -595,7 +595,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.61
+  "purity": 98.83
  },
  "185.10.18.238": {
   "asn_type": "hosting",
@@ -703,7 +703,7 @@
  },
  "185.221.223.198": {
   "asn_type": "hosting",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "HZ NA68",
   "company_type": "business",
   "is_abuser": false,
@@ -716,7 +716,7 @@
  },
  "185.234.100.241": {
   "asn_type": "hosting",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "Jogcorp SAS",
   "company_type": "hosting",
   "is_abuser": false,
@@ -937,7 +937,7 @@
  },
  "193.47.60.233": {
   "asn_type": "isp",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1054,7 +1054,7 @@
  },
  "195.133.44.21": {
   "asn_type": "hosting",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "GLB Bulut Teknolojisi Limited Sirketi",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1171,7 +1171,7 @@
  },
  "2.7.113.69": {
   "asn_type": "isp",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "POP GRE",
   "company_type": "business",
   "is_abuser": false,
@@ -1275,7 +1275,7 @@
  },
  "216.57.106.100": {
   "asn_type": "hosting",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "Timeweb, LLP",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1301,7 +1301,7 @@
  },
  "217.179.48.74": {
   "asn_type": "government",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "VDSKA NL1",
   "company_type": "business",
   "is_abuser": false,
@@ -1730,7 +1730,7 @@
  },
  "66.163.118.13": {
   "asn_type": "hosting",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "GTHost",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1739,7 +1739,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.05
+  "purity": 99.1
  },
  "66.163.118.177": {
   "asn_type": "hosting",
@@ -1847,7 +1847,7 @@
  },
  "82.115.4.65": {
   "asn_type": "hosting",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "SIA VEESP",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2107,7 +2107,7 @@
  },
  "88.216.60.68": {
   "asn_type": "hosting",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "Company 64d34573Gz9YjyWz",
   "company_type": "business",
   "is_abuser": false,
@@ -2159,7 +2159,7 @@
  },
  "89.19.210.121": {
   "asn_type": "hosting",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "Timeweb, LLP",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2289,7 +2289,7 @@
  },
  "91.211.114.208": {
   "asn_type": "isp",
-  "checked": 1797460152,
+  "checked": 1798074208,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -2411,19 +2411,6 @@
   "company_type": "hosting",
   "is_abuser": false,
   "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
- "99.63.206.163": {
-  "asn_type": "isp",
-  "checked": 1797460152,
-  "company": "AT&T Enterprises, LLC",
-  "company_type": "isp",
-  "is_abuser": false,
-  "is_datacenter": false,
   "is_mobile": false,
   "is_proxy": false,
   "is_tor": false,
