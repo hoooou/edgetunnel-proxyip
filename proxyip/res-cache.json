@@ -2417,19 +2417,6 @@
   "is_vpn": false,
   "purity": 100.0
  },
- "94.228.161.150": {
-  "asn_type": "hosting",
-  "checked": 1797535881,
-  "company": "NetCrafters OU",
-  "company_type": "hosting",
-  "is_abuser": true,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
  "94.228.168.228": {
   "asn_type": "hosting",
   "checked": 1798017871,
@@ -2476,6 +2463,19 @@
   "company_type": "hosting",
   "is_abuser": false,
   "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
+ "99.63.206.163": {
+  "asn_type": "isp",
+  "checked": 1798143910,
+  "company": "AT&T Enterprises, LLC",
+  "company_type": "isp",
+  "is_abuser": false,
+  "is_datacenter": false,
   "is_mobile": false,
   "is_proxy": false,
   "is_tor": false,
