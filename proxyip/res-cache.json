@@ -690,7 +690,7 @@
  },
  "185.138.88.7": {
   "asn_type": "hosting",
-  "checked": 1797584511,
+  "checked": 1798191822,
   "company": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
   "company_type": "hosting",
   "is_abuser": true,
@@ -699,7 +699,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.61
+  "purity": 99.22
  },
  "185.155.220.96": {
   "asn_type": "business",
@@ -1457,7 +1457,7 @@
  },
  "24.78.21.213": {
   "asn_type": "isp",
-  "checked": 1797584511,
+  "checked": 1798191822,
   "company": "Shaw Communications",
   "company_type": "isp",
   "is_abuser": false,
@@ -1563,19 +1563,6 @@
   "asn_type": "hosting",
   "checked": 1797972029,
   "company": "Baxet Group Inc.",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 100.0
- },
- "45.144.232.27": {
-  "asn_type": "isp",
-  "checked": 1797584511,
-  "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
   "is_datacenter": true,
@@ -1741,19 +1728,6 @@
   "is_vpn": false,
   "purity": 100.0
  },
- "5.61.42.102": {
-  "asn_type": "hosting",
-  "checked": 1797584511,
-  "company": "3nt solutions LLP",
-  "company_type": "hosting",
-  "is_abuser": false,
-  "is_datacenter": true,
-  "is_mobile": false,
-  "is_proxy": false,
-  "is_tor": false,
-  "is_vpn": false,
-  "purity": 99.95
- },
  "62.251.108.251": {
   "asn_type": "isp",
   "checked": 1797972029,
@@ -1886,7 +1860,7 @@
  },
  "80.89.238.254": {
   "asn_type": "hosting",
-  "checked": 1797584511,
+  "checked": 1798191822,
   "company": "Podaon SIA",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1951,7 +1925,7 @@
  },
  "82.21.4.172": {
   "asn_type": "hosting",
-  "checked": 1797584511,
+  "checked": 1798191822,
   "company": "UP-NETWORK Sarl",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1960,7 +1934,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.61
+  "purity": 100.0
  },
  "82.64.120.239": {
   "asn_type": "isp",
