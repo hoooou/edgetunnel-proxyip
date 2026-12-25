@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:26:50Z",
+  "generated_at": "2026-12-25T01:04:19Z",
   "definition": "ipapi.is company.type=isp and is_datacenter=false; purity=100*(1-company.abuser_score)",
   "order": "candidates -> ip-api non-hosting -> reachable with own IPv4 egress -> ipapi.is residential/purity -> sites + bandwidth",
   "countries": [
@@ -28,40 +28,22 @@
   "min_purity": 90.0,
   "candidates": 1420,
   "not_hosting": 234,
-  "own_egress": 151,
-  "residential": 8,
-  "usable": 7,
+  "own_egress": 172,
+  "residential": 9,
+  "usable": 6,
   "results": [
     {
-      "proxyip": "89.34.167.181",
-      "delay_ms": 1659,
-      "down_mbps": 9.1,
-      "up_mbps": 2.1,
-      "site_ttfb_s": [
-        0.92,
-        1.7,
-        1.63
-      ],
-      "video_ttfb_s": 0.8,
-      "video_mbps": 8.6,
-      "country": "GB",
-      "colo": "LHR",
-      "company": "Hyperoptic Ltd",
-      "purity": 100.0,
-      "is_mobile": false
-    },
-    {
       "proxyip": "123.51.23.113",
-      "delay_ms": 1304,
-      "down_mbps": 13.2,
-      "up_mbps": 2.6,
+      "delay_ms": 1388,
+      "down_mbps": 11.4,
+      "up_mbps": 2.4,
       "site_ttfb_s": [
-        1.23,
-        1.38,
-        1.27
+        1.33,
+        1.56,
+        1.42
       ],
-      "video_ttfb_s": 0.66,
-      "video_mbps": 9.7,
+      "video_ttfb_s": 0.79,
+      "video_mbps": 7.6,
       "country": "AU",
       "colo": "SYD",
       "company": "TELCOINABOX PTY LTD - network administrator",
@@ -70,16 +52,16 @@
     },
     {
       "proxyip": "71.168.153.36",
-      "delay_ms": 1373,
-      "down_mbps": 12.4,
-      "up_mbps": 2.5,
+      "delay_ms": 1493,
+      "down_mbps": 10.3,
+      "up_mbps": 2.2,
       "site_ttfb_s": [
-        1.4,
-        1.35,
-        1.38
+        1.45,
+        1.54,
+        1.57
       ],
-      "video_ttfb_s": 0.66,
-      "video_mbps": 9.5,
+      "video_ttfb_s": 0.78,
+      "video_mbps": 6.6,
       "country": "US",
       "colo": "EWR",
       "company": "Verizon Business",
@@ -88,16 +70,16 @@
     },
     {
       "proxyip": "174.108.80.25:8443",
-      "delay_ms": 1501,
-      "down_mbps": 7.6,
-      "up_mbps": 3.5,
+      "delay_ms": 1729,
+      "down_mbps": 7.9,
+      "up_mbps": 2.0,
       "site_ttfb_s": [
-        1.4,
-        1.35,
-        1.56
+        1.62,
+        1.5,
+        1.6
       ],
-      "video_ttfb_s": 0.68,
-      "video_mbps": 9.4,
+      "video_ttfb_s": 1.06,
+      "video_mbps": 6.5,
       "country": "US",
       "colo": "ATL",
       "company": "Charter Communications LLC",
@@ -106,16 +88,16 @@
     },
     {
       "proxyip": "24.78.21.213",
-      "delay_ms": 1362,
-      "down_mbps": 8.1,
-      "up_mbps": 4.6,
+      "delay_ms": 1548,
+      "down_mbps": 11.0,
+      "up_mbps": 4.1,
       "site_ttfb_s": [
-        1.41,
-        1.52,
-        1.6
+        1.51,
+        1.64,
+        1.63
       ],
-      "video_ttfb_s": 0.68,
-      "video_mbps": 9.5,
+      "video_ttfb_s": 1.03,
+      "video_mbps": 6.6,
       "country": "CA",
       "colo": "ORD",
       "company": "Shaw Communications",
@@ -124,16 +106,16 @@
     },
     {
       "proxyip": "24.141.96.92:8443",
-      "delay_ms": 1350,
-      "down_mbps": 5.7,
-      "up_mbps": 2.4,
+      "delay_ms": 1642,
+      "down_mbps": 7.2,
+      "up_mbps": 2.2,
       "site_ttfb_s": [
-        1.31,
-        1.35,
-        1.49
+        1.43,
+        1.55,
+        1.51
       ],
-      "video_ttfb_s": 0.68,
-      "video_mbps": 9.4,
+      "video_ttfb_s": 1.03,
+      "video_mbps": 6.7,
       "country": "CA",
       "colo": "YYZ",
       "company": "Cogeco Cable Canada Inc.",
@@ -142,16 +124,16 @@
     },
     {
       "proxyip": "86.53.110.160",
-      "delay_ms": 1539,
-      "down_mbps": 8.2,
-      "up_mbps": 2.1,
+      "delay_ms": 1832,
+      "down_mbps": 7.8,
+      "up_mbps": 2.0,
       "site_ttfb_s": [
-        1.58,
-        1.62,
-        1.52
+        1.68,
+        1.83,
+        1.67
       ],
-      "video_ttfb_s": 0.7,
-      "video_mbps": 9.2,
+      "video_ttfb_s": 0.92,
+      "video_mbps": 7.6,
       "country": "DE",
       "colo": "FRA",
       "company": "GTT-CUSTOMER",
