@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:22:57Z",
+  "generated_at": "2026-12-26T00:47:53Z",
   "source": "https://zip.cm.edu.kg.cmliussss.net/all.json",
   "probe": "https://claude.ai/cdn-cgi/trace",
   "sites": [
@@ -30,32 +30,32 @@
     {
       "proxyip": "178.157.15.73",
       "colo": "AMS",
-      "delay_median_ms": 2072.5,
-      "delay_max_ms": 2147,
+      "delay_median_ms": 2126.5,
+      "delay_max_ms": 2205,
       "site_ttfb_s": [
-        2.13,
-        2.2,
-        2.13
+        2.21,
+        2.33,
+        2.21
       ],
-      "down_mbps": 7.1,
-      "up_mbps": 2.7,
-      "video_ttfb_s": 0.81,
-      "video_mbps": 7.7
+      "down_mbps": 7.3,
+      "up_mbps": 2.5,
+      "video_ttfb_s": 0.83,
+      "video_mbps": 7.8
     },
     {
       "proxyip": "84.51.54.101:2053",
       "colo": "AMS",
-      "delay_median_ms": 2112.0,
-      "delay_max_ms": 2209,
+      "delay_median_ms": 2120.0,
+      "delay_max_ms": 2123,
       "site_ttfb_s": [
-        2.08,
-        2.31,
-        2.15
+        2.24,
+        2.18,
+        2.04
       ],
       "down_mbps": 7.3,
-      "up_mbps": 2.7,
-      "video_ttfb_s": 0.89,
-      "video_mbps": 7.1
+      "up_mbps": 2.5,
+      "video_ttfb_s": 0.76,
+      "video_mbps": 9.2
     }
   ]
 }
