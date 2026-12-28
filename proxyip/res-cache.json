@@ -428,6 +428,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "154.12.33.148": {
+  "asn_type": "isp",
+  "checked": 1798454383,
+  "company": "NetLab Global",
+  "company_type": "isp",
+  "is_abuser": false,
+  "is_datacenter": false,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 99.93
+ },
  "154.29.150.164": {
   "asn_type": "isp",
   "checked": 1797972029,
@@ -1260,6 +1273,19 @@
   "is_vpn": false,
   "purity": 100.0
  },
+ "212.22.74.165": {
+  "asn_type": "isp",
+  "checked": 1798454383,
+  "company": "Baykov Ilya Sergeevich",
+  "company_type": "hosting",
+  "is_abuser": false,
+  "is_datacenter": true,
+  "is_mobile": false,
+  "is_proxy": false,
+  "is_tor": false,
+  "is_vpn": false,
+  "purity": 100.0
+ },
  "212.87.222.32": {
   "asn_type": "hosting",
   "checked": 1798057296,
@@ -1470,7 +1496,7 @@
  },
  "31.169.127.211": {
   "asn_type": "isp",
-  "checked": 1797847074,
+  "checked": 1798454383,
   "company": "Baykov Ilya Sergeevich",
   "company_type": "hosting",
   "is_abuser": false,
@@ -1479,7 +1505,7 @@
   "is_proxy": false,
   "is_tor": false,
   "is_vpn": false,
-  "purity": 99.8
+  "purity": 99.61
  },
  "38.242.229.125": {
   "asn_type": "hosting",
