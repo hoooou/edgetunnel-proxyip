@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:36:00Z",
+  "generated_at": "2027-01-02T09:48:24Z",
   "definition": "ipapi.is company.type=isp and is_datacenter=false; purity=100*(1-company.abuser_score)",
   "order": "candidates -> ip-api non-hosting -> reachable with own IPv4 egress -> ipapi.is residential/purity -> sites + bandwidth",
   "countries": [
@@ -26,24 +26,42 @@
     "US"
   ],
   "min_purity": 90.0,
-  "candidates": 1378,
+  "candidates": 1370,
   "not_hosting": 222,
-  "own_egress": 158,
-  "residential": 9,
-  "usable": 6,
+  "own_egress": 155,
+  "residential": 10,
+  "usable": 8,
   "results": [
     {
-      "proxyip": "71.168.153.36",
-      "delay_ms": 1249,
-      "down_mbps": 11.4,
+      "proxyip": "89.34.167.181",
+      "delay_ms": 1479,
+      "down_mbps": 10.0,
       "up_mbps": 2.2,
       "site_ttfb_s": [
-        1.29,
         1.38,
-        1.37
+        1.45,
+        1.42
       ],
-      "video_ttfb_s": 0.6,
-      "video_mbps": 9.4,
+      "video_ttfb_s": 0.43,
+      "video_mbps": 14.0,
+      "country": "GB",
+      "colo": "LHR",
+      "company": "Hyperoptic Ltd",
+      "purity": 100.0,
+      "is_mobile": false
+    },
+    {
+      "proxyip": "71.168.153.36",
+      "delay_ms": 1105,
+      "down_mbps": 13.6,
+      "up_mbps": 2.7,
+      "site_ttfb_s": [
+        1.03,
+        1.07,
+        1.13
+      ],
+      "video_ttfb_s": 0.43,
+      "video_mbps": 14.2,
       "country": "US",
       "colo": "EWR",
       "company": "Verizon Business",
@@ -51,35 +69,17 @@
       "is_mobile": false
     },
     {
-      "proxyip": "174.108.80.25:8443",
-      "delay_ms": 1414,
-      "down_mbps": 8.3,
-      "up_mbps": 2.9,
-      "site_ttfb_s": [
-        1.42,
-        1.41,
-        1.47
-      ],
-      "video_ttfb_s": 0.62,
-      "video_mbps": 9.2,
-      "country": "US",
-      "colo": "IAD",
-      "company": "Charter Communications LLC",
-      "purity": 99.99,
-      "is_mobile": false
-    },
-    {
       "proxyip": "172.117.126.136",
-      "delay_ms": 1118,
-      "down_mbps": 7.5,
-      "up_mbps": 2.7,
+      "delay_ms": 920,
+      "down_mbps": 6.4,
+      "up_mbps": 5.5,
       "site_ttfb_s": [
-        1.14,
-        5.11,
-        1.16
+        0.94,
+        0.97,
+        1.0
       ],
-      "video_ttfb_s": 0.64,
-      "video_mbps": 9.0,
+      "video_ttfb_s": 0.42,
+      "video_mbps": 14.1,
       "country": "US",
       "colo": "LAX",
       "company": "Charter Communications LLC",
@@ -87,35 +87,35 @@
       "is_mobile": false
     },
     {
-      "proxyip": "24.78.21.213",
-      "delay_ms": 1603,
-      "down_mbps": 12.3,
-      "up_mbps": 3.4,
+      "proxyip": "174.108.80.25:8443",
+      "delay_ms": 1214,
+      "down_mbps": 7.6,
+      "up_mbps": 4.1,
       "site_ttfb_s": [
-        1.41,
-        1.39,
-        1.36
+        1.16,
+        1.22,
+        1.26
       ],
-      "video_ttfb_s": 0.66,
-      "video_mbps": 8.3,
-      "country": "CA",
-      "colo": "ORD",
-      "company": "Shaw Communications",
-      "purity": 99.98,
+      "video_ttfb_s": 0.47,
+      "video_mbps": 13.0,
+      "country": "US",
+      "colo": "IAD",
+      "company": "Charter Communications LLC",
+      "purity": 99.99,
       "is_mobile": false
     },
     {
       "proxyip": "123.51.23.113",
-      "delay_ms": 2142,
-      "down_mbps": 9.2,
-      "up_mbps": 2.3,
+      "delay_ms": 1122,
+      "down_mbps": 15.0,
+      "up_mbps": 3.9,
       "site_ttfb_s": [
-        1.18,
-        1.34,
-        1.22
+        1.02,
+        1.16,
+        1.06
       ],
-      "video_ttfb_s": 0.65,
-      "video_mbps": 8.8,
+      "video_ttfb_s": 0.47,
+      "video_mbps": 13.2,
       "country": "AU",
       "colo": "SYD",
       "company": "TELCOINABOX PTY LTD - network administrator",
@@ -123,17 +123,53 @@
       "is_mobile": false
     },
     {
-      "proxyip": "154.12.33.148",
-      "delay_ms": 1016,
-      "down_mbps": 14.3,
-      "up_mbps": 3.0,
+      "proxyip": "24.78.21.213",
+      "delay_ms": 1128,
+      "down_mbps": 13.6,
+      "up_mbps": 3.5,
       "site_ttfb_s": [
-        1.02,
-        1.05,
-        1.1
+        1.12,
+        1.23,
+        1.16
       ],
-      "video_ttfb_s": 0.81,
-      "video_mbps": 8.1,
+      "video_ttfb_s": 0.5,
+      "video_mbps": 13.3,
+      "country": "CA",
+      "colo": "ORD",
+      "company": "Shaw Communications",
+      "purity": 99.98,
+      "is_mobile": false
+    },
+    {
+      "proxyip": "82.64.120.239",
+      "delay_ms": 1370,
+      "down_mbps": 9.6,
+      "up_mbps": 2.2,
+      "site_ttfb_s": [
+        1.43,
+        1.51,
+        1.5
+      ],
+      "video_ttfb_s": 0.5,
+      "video_mbps": 12.8,
+      "country": "FR",
+      "colo": "CDG",
+      "company": "Free SAS",
+      "purity": 99.97,
+      "is_mobile": false
+    },
+    {
+      "proxyip": "154.12.33.148",
+      "delay_ms": 884,
+      "down_mbps": 15.4,
+      "up_mbps": 3.5,
+      "site_ttfb_s": [
+        0.84,
+        0.88,
+        0.85
+      ],
+      "video_ttfb_s": 0.58,
+      "video_mbps": 11.8,
       "country": "US",
       "colo": "LAX",
       "company": "NetLab Global",
